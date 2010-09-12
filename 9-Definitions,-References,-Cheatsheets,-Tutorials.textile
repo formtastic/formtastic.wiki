@@ -44,6 +44,12 @@ The Document Object Model (DOM) is a cross-platform and language-independent con
 
 ??"Wikipedia: The Document Object Model":http://en.wikipedia.org/wiki/Document_Object_Model??
 
+<a name="html_tag"></a> <h4> HTML Root Element</h4>
+
+@<html>...</html>@ is the Root element of an HTML document; all other elements are contained in this. The HTML element delimits the beginning and the end of an HTML document. Standardised in HTML 2.0; still current.
+
+??"Wikipedia: HTML Element":http://en.wikipedia.org/wiki/HTML_element??
+
 <a name="tutorials"></a>
 
 h2. Tutorials
