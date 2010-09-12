@@ -226,16 +226,35 @@ h2. buttons  options - alias: button_field_set
 @<%= form.buttons %>@ creates a submit input tag with the value "Save [model name]" (for existing records) or "Create [model name]" (for new records).
 
 The value of the button label text can be overridden as follows:
-@<%= form.commit_button "Go" %>@
+
+<pre>
+<% form.buttons do %>
+      <%= form.commit_button "Go" } %>
+    <% end %>
+</pre>
+
 or
- @<%= form.commit_button :label => "Go" %>@
+
+<pre>
+<% form.buttons do %>
+      <%= form.commit_button :label => "Go" } %>
+    <% end %>
+</pre>
+
 which produces this HTML:
+
 @<input name="commit" type="submit" value="Go" class="{create|update|submit}" />@
 
 You can also pass html attributes to the button input, with or without the button text:
 
-@<%= form.commit_button :class => "pretty" %>@
+<pre>
+<% form.buttons do %>
+      <%= form.commit_button :button_html => { :class => "primary" } %>
+    <% end %>
+</pre>
+
 is rendered as:
+
 @<input name="commit" type="submit" value="Save Post" class="pretty {create|update|submit}" />@
 
 See *inputs options* for html attributes and special options
