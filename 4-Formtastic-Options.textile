@@ -13,6 +13,18 @@ Formtastic does not change any of the standard Rails form inputs, so you can sti
   <% end %>
 </pre>
 
+or as a somewhat nonsensical Ajax form with Rails label and text_field methods mixed in with Formtastic's inputs method:
+
+<pre>
+<% semantic_form_remote_for @book, :update => "user_msg" do |form| %>
+    <%= label(:book, :title) %>
+    <%= form.text_field(:title) %>
+    <%= form.inputs :description, :publisher, :still_in_print, :published,
+    :isbn_number, :price, :authors, :format_types, :created_at, :updated_at%>
+    <%= form.buttons %>
+<% end %>
+</pre>
+
 <a name="inputs_options"></a>
 
 h2. inputs options  - alias: input_field_set
@@ -100,7 +112,7 @@ In this example, only two model attributes (the book title and a free form ratin
 
 <pre>
 <% semantic_form_for @book do |form| %>
-    <%= form.inputs %>
+    <%= form.inputs :title, :rating %>
     <%= form.buttons %>
 <% end %>
 </pre>
