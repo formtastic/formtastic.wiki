@@ -8,18 +8,23 @@ h2. Index
 <a name="links"></a> <h2>Reference Links</h2>
 
 * "Formtastic RDoc Documentation":http://rdoc.info/projects/justinfrench/formtastic
+
 * "Learning to Love Forms":http://www.slideshare.net/AaronGustafson/learning-to-love-forms-web-directions-south-07
+
 * "Rails ActiveRecord Associations Class Methods Documentation":http://api.rubyonrails.org/classes/ActiveRecord/Associations/ClassMethods.html
 ** belongs_to
 ** has_one
 ** has_many
 ** has_and_belongs_to_many 
-* "W3schools.com : HTML Forms":http://www.w3schools.com/html/html_forms.asp
-* "W3schools.com : Input":http://www.w3schools.com/tags/tag_input.asp
-* "W3schools.com : Fieldsets":http://www.w3schools.com/tags/tag_fieldset.asp
-* "W3schools.com : Legends":http://www.w3schools.com/tags/tag_legend.asp
-* "W3schools.com : Submit Button":http://www.w3schools.com/tags/tag_button.asp
 
+* W3schools
+** "W3schools.com : HTML Forms":http://www.w3schools.com/html/html_forms.asp
+** "W3schools.com : Input":http://www.w3schools.com/tags/tag_input.asp
+** "W3schools.com : Fieldsets":http://www.w3schools.com/tags/tag_fieldset.asp
+** "W3schools.com : Legends":http://www.w3schools.com/tags/tag_legend.asp
+** "W3schools.com : Submit Button":http://www.w3schools.com/tags/tag_button.asp
+
+* "Internationalization and localization - i18n":http://en.wikipedia.org/wiki/Internationalization_and_localization
 <a name="definitions"></a> <h2>Definitions</h2>
 
 <a name="meta"></a> <h4>Metaprogramming </h4>
