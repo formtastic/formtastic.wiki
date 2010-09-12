@@ -2,7 +2,7 @@ _In the Formtastic 0.9.8 gem (to be released soon), there will be a deprecation 
 
 h3. Where we started
 
-Rails does a really bad job of the :selected option in it's helpers.  In most cases, using a @:selected@ option will _override_ the value. If you're using the same form partial or view for creating and editing your models, you'll find that's a pretty bad thing.  There is at least one helper in which the @:selected@ option behaves more like a _default_, only applying this selection if the model doesn't already have a value.
+Rails does a really bad job of the :selected option in its helpers.  In most cases, using a @:selected@ option will _override_ the value. If you're using the same form partial or view for creating and editing your models, you'll find that's a pretty bad thing.  There is at least one helper in which the @:selected@ option behaves more like a _default_, only applying this selection if the model doesn't already have a value.
 
 We think the latter _default_ behaviour is much more ideal, so quite a bit of work was done to apply this, starting with a few hits-and-misses on the date and time inputs in the 0.9.7 gem (which has a bug), and then we stormed through every selectable input and try to apply this logic as a new @:default@ option, replacing and fixing the behaviour of @:selected@ and @:checked@.
 
