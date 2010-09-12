@@ -1,9 +1,9 @@
 h2. Formtastic's Form Options
 
 <br>
+<a name="rails_options"></a>
 Formtastic does not change any of the standard Rails form inputs, so you can still use them as expected (even mix and match). For example:
 
-<a name="rails_options"></a>
 <pre>
   <% semantic_form_for @book,
   :url => select_books_by_author_path ,
