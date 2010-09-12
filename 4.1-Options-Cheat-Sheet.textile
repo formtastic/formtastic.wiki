@@ -1,8 +1,9 @@
-h2. Formtastic Options Cheat Sheet
+h2. Formtastic Options: Cheat Sheet
 
 * @semantic_form_for@ Options (Rails Options)
-** :url => a_custom_path
-**  :html => {:method => :get, :name => "a_name_for_the_form"}
+** :url
+** :html
+"See Example":http://wiki.github.com/justinfrench/formtastic/4-formtastic-options
 
 * @inputs@ Options
 ** *Formtastic*
