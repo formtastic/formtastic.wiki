@@ -47,7 +47,7 @@ XMLNS is an "attribute selector":http://www.w3.org/TR/CSS2/selector.html#attribu
 
 h4. Clearfix
 
-The Formtastic file formtastic.css contains a set of css declarations know by the idiom clearfix.
+The Formtastic file formtastic.css contains a set of css declarations know as clearfix.
 
 Clearfix is a solution for "the problem of overlapping containers":http://wiki.github.com/justinfrench/formtastic/9-definitions-references-cheatsheets-tutorials#clearfix. It's a solution that uses css hacks, as well as, specific declarations to fix the overlapping container problem.  
 
