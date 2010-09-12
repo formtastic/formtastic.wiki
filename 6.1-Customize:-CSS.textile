@@ -17,7 +17,7 @@ Most notable is the choice to wrap each "input" in an @<li>@ tag, and each group
 The provided stylesheets are *general purpose*, meaning that they're trying to solve a problem for a lot of people, in a lot of very different contexts, websites and layouts.  This means a few things:
 
 # they can't and won't suit all situations
-# they're relatively bloated and verbose
+# they're relatively bloated and verbose, when compared to purpose-built styles for a given situation
 
 If you have a skilled stylesheet author in your team, you may choose to simply write your own CSS. Justin French (the creator of Formtastic) doesn't use the default stylesheets on any of his own projects, as it's far faster to write styles that suit the rest of his layout, only styling the parts of Formtastic he needs.
 
