@@ -14,3 +14,6 @@ Some relevant and useful additions:
 
 *Client-side validations* that is compatible with Formtastic markup:
 "http://github.com/grimen/validatious-on-rails":http://github.com/grimen/validatious-on-rails
+
+*Formtastic jRails Autocomplete* - An input plugin for Formtastic to render autocomplete fields automagically using jQuery:
+"http://github.com/michelefranzin/formtastic_jrails_autocomplete":http://github.com/michelefranzin/formtastic_jrails_autocomplete
