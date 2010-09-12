@@ -21,6 +21,7 @@ h4. @inputs@
 
 h4. @input@
 * @:as@ - override the input type (eg force a :string to render as a @:password@ field)
+* @:collection@ - customizes the options available in the select by passing in a collection (an Array or Hash) 
 * @:hint@ - provide some text to hint or help the user provide the correct information for a field
 * @:input_html@ - provide options that will be passed down to the generated input
 * @:label@ - use something other than the method name as the label text, when false no label is printed
