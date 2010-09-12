@@ -5,8 +5,7 @@ h2. Formtastic Options: Cheat Sheet
 
 * :url
 * :html
-
-<a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
 
 h4. @inputs@
 
@@ -17,9 +16,18 @@ h4. @inputs@
 ** Standard Attributes - :class, : dir, : id, : lang, : style, : title, : xml:lang
 ** Event Attributes - : onclick, : ondblclick, : onmousedown, : onmousemove, : onmouseout, : onmouseover, : onmouseup,: onkeydown, : onkeypress, : onkeyup
 
-<a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
+* _HTML legend attributes_
+** Standard Attributes - same as fieldset plus : accesskey
+** Event Attributes - : same as fieldset
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
 
 h4. @input@
-<br>
+* :as - override the input type (eg force a :string to render as a :password field)
+* :label - use something other than the method name as the label text, when false no label is printed
+* :required - specify if the column is required (true) or not (false)
+* :hint - provide some text to hint or help the user provide the correct information for a field
+* :input_html - provide options that will be passed down to the generated input
+* :wrapper_html - provide options that will be passed down to the li wrapper
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
 
 h4. @buttons@
