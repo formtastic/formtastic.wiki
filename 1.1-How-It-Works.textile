@@ -72,7 +72,7 @@ For associated tables (publishers, authors and format_types in the example), the
 
 If you check the rendered HTML, only one select input is created and it's for the @belongs_to@ association with the @Publisher@ model. There are no multi-selects,  rendered for the habtm associations with the @authors@ and @format_types@ models.
 
-In order to have the Formtastic code block include the @authors@ and @format_types@ as multi-select inputs, there is a requirement to explicitly identify which @Book@ model attributes include in the rendered form and, as well as, _which habtm associated models to include_.  
+In order to have the Formtastic code block include the @authors@ and @format_types@ as multi-select inputs, there is a requirement to explicitly identify which @Book@ model attributes to include in the rendered form and, as well as, _which habtm associated models to include_.  
 
 This code block:
 
@@ -93,7 +93,7 @@ needs to be expanded to to include the @Book@ model attribute names and the plur
 <% end %>
 </pre>
 
-Just to be clear, options listed after the form.inputs method is a mix of @book attribute names and associated model names.
+Just to be clear, the options listed after the form.inputs method are a mix of @book attribute names and associated model names.
 
 Formtastic's naming convention can be overridden. If someone prefers to have the authors table use author_name instead of name to identify the author and have it included in the select as the values label then the following code change is needed:
 
