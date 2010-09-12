@@ -16,6 +16,8 @@ h4. @inputs@
 * _HTML fieldset and legend attributes_
 ** pending ...
 
+<a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
+
 h4. @input@
 <br>
 
