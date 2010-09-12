@@ -18,4 +18,6 @@ Please let us know by adding a link to [[In The Wild]].
 
 h2. Donate your time (or your money)
 
-I love working on this plugin, but it'll be far more awesome with your help.  You can "donate money through pledgie":http://pledgie.org/campaigns/2178, but *your time is just as important*.  Rigorous testing on real projects is always appreciated, the wiki could use some tutorials or "getting started" guides, the documentation is good but could always be better, and you could always fork the project and start work on some new features.
+I love working on this plugin, but it'll be far more awesome with your help.  If you're using Formtastic on a commercial project and it's saved you some time —or if you're just flush with cash — you can "donate money through pledgie":http://pledgie.org/campaigns/2178, but *your time is just as important*, which is lucky, because no one ever donates money to opensource projects anyway :)
+
+Rigorous testing and feedback from real projects is always appreciated, the wiki could use some tutorials or "getting started" guides, the documentation is good but could always be better, and you could always fork the project and start work on some new features.
