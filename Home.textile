@@ -10,9 +10,9 @@ h2. There's now a Google Group
 
 If you have questions about using Formtastic, or would like to suggest new features, please join the "Formtastic Google Group":http://groups.google.com.au/group/formtastic
 
-h2. We're talking a bit about what will make it into 1.0
+h2. Frequently Asked Questions
 
-Although poorly named, the [[Wishlist]] seems to be the place I'm keeping track of the suggestions right now.
+Yes, there are some, and yes, I'm trying to answer them in the [[FAQs]].
 
 h2. If you're using Formtastic...
 
