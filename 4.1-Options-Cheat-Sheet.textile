@@ -39,6 +39,6 @@ h4. @input@
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
 <br>
 
-h4. @buttons@
+h4. @buttons@ or @button_field_set@
 
 See inputs options for html attributes and special options
