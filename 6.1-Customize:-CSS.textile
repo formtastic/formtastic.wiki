@@ -115,7 +115,7 @@ h4. Incompatible CSS: Internet Explorer
 
 As "IE 6's market share":http://www.w3schools.com/browsers/browsers_stats.asp drops, this sub-topic may only be relevant for a client group, that for some reason, is still locked into using IE 6.
 
-With that introduction, the formtastic.css file, as of Formtastic version 0.98, uses the css "child selector (>) operator":http://reference.sitepoint.com/css/childselector which IE 6 does not support.
+With that introduction, the formtastic.css file, as of Formtastic version 0.98, uses the css "child selector  operator":http://reference.sitepoint.com/css/childselector (>) which IE 6 does not support.
 
 <pre>
 form.formtastic fieldset > ol > li.string input { max-width: 74%; }
