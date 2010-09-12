@@ -1,1 +1,45 @@
-pending...
+h2. Index
+
+<a href="#links">Reference Links</a>
+<a href="#meta">Metaprogramming </a>
+<a href="#dom">Domain Specific Language</a>
+<a href="#cheatsheets">Cheatsheets</a>
+
+<a name="links"></a>
+
+h2. Reference Links
+
+* "Formtastic RDoc Documentation":http://rdoc.info/projects/justinfrench/formtastic
+* "Learning to Love Forms":http://www.slideshare.net/AaronGustafson/learning-to-love-forms-web-directions-south-07
+* "Rails ActiveRecord Associations Class Methods Documentation":http://api.rubyonrails.org/classes/ActiveRecord/Associations/ClassMethods.html
+** belongs_to
+** has_one
+** has_many
+** has_and_belongs_to_many 
+* "W3schools.com : HTML Forms":http://www.w3schools.com/html/html_forms.asp
+* "W3schools.com : Input":http://www.w3schools.com/tags/tag_input.asp
+* "W3schools.com : Fieldsets":http://www.w3schools.com/tags/tag_fieldset.asp
+* "W3schools.com : Legends":http://www.w3schools.com/tags/tag_legend.asp
+* "W3schools.com : Submit Button":http://www.w3schools.com/tags/tag_button.asp
+
+<a name="meta"></a> <h2>Metaprogramming </h2>
+
+Metaprogramming is the writing of computer programs that write or manipulate other programs (or themselves) as their data, or that do part of the work at compile time that would otherwise be done at runtime. In many cases, this allows programmers to get more done in the same amount of time as they would take to write all the code manually, or it gives programs greater flexibility to efficiently handle new situations without recompilation.
+
+??"Wikipedia: Metaprogramming":http://en.wikipedia.org/wiki/Metaprogramming??
+
+<a name="domain"></a> <h2>Domain Specific Language (DSL)</h2>
+
+In software development, a domain-specific language (DSL) is a programming language or specification language dedicated to a particular problem domain, a particular problem representation technique, and/or a particular solution technique. The concept isn't new—special-purpose programming languages and all kinds of modeling/specification languages have always existed, but the term has become more popular due to the rise of domain-specific modeling.
+
+??"Wikipedia: Domain Specific Language":http://en.wikipedia.org/wiki/Domain-specific_language??
+
+<a name="dom"></a> <h2> Document Object Model (DOM)</h2>
+
+The Document Object Model (DOM) is a cross-platform and language-independent convention for representing and interacting with objects in HTML, XHTML and XML documents. Aspects of the DOM (such as its "Elements") may be addressed and manipulated within the syntax of the programming language in use. The public interface of a DOM are specified in its Application Programming Interface (API).
+
+??"Wikipedia: The Document Object Model":http://en.wikipedia.org/wiki/Document_Object_Model??
+
+<a name="cheatsheets"></a> <h2> Formtastic Cheatsheets</h2>
+
+Pending ...
