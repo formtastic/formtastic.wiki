@@ -4,7 +4,7 @@ h2. Index
 <a href="#meta">Metaprogramming </a>
 <a href="#domain">Domain Specific Language</a>
 <a href="#dom">Document Object Model (DOM)</a>
-<a href="#tutorials">Cheatsheets</a>
+<a href="#tutorials">Tutorials</a>
 <a href="#cheatsheets">Cheatsheets</a>
 
 h2. Reference Links
