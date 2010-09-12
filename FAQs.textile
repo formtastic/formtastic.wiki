@@ -56,11 +56,12 @@ Since Rails 3 (and everyone else) is moving away from XHTML towards HTML5 (or ev
 
 h2. How do I fix "Undefined Method `semantic_form_for'"?
 
-In the event you get an "Undefined Method semantic_form_for" error, there's usually three reasons for this happening:
+In the event you get an "Undefined Method semantic_form_for" error, there's usually four reasons for this happening:
 
 1. You haven't specified the gem in your environment.rb (@config.gem 'formtastic', :source => 'http://gemcutter.org'@)
 2. You haven't restarted your server after adding the gem to your environment (or after installing as a plugin)
 3. You've specified the order your plugins should load in environment.rb with @config.plugins@, but haven't included Formtastic in the list
+4. You're not running the latest formtastic. Try upgrading to the latest and seeing if that fixes it.
 
 h2. What's up with the justinfrench-formtastic gem?
 
