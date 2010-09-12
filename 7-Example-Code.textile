@@ -75,7 +75,7 @@ class Publisher < ActiveRecord::Base
 end
 </pre>
 
-<h4>Table Migration Files</h4>
+<a name="migration_file_books"></a><h4>Table Migration Files</h4>
 
 <pre>
 class CreateBooks < ActiveRecord::Migration
