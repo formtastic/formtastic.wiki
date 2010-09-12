@@ -57,6 +57,6 @@ Michael Guterl wrote about "extending formtastic with a sprinkle of jQuery":http
 Jésus Lopes wrote a "blog post in pt-BR": http://jlopes.zigotto.com.br/rails/formularios-com-formtastic
 
 <a name="cheatsheets"></a>
-<h2> Formtastic Cheatsheets</h2>
+<h2>Cheatsheets</h2>
 
 Pending ...
