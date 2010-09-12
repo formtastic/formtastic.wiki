@@ -9,5 +9,8 @@ Some relevant and useful additions:
 *In-place editor* for Formtastic:
 "http://github.com/rubymood/jintastic":http://github.com/rubymood/jintastic
 
+*ValidationReflection* - for auto detecting :required options in inputs fields by checking the validations on the model
+"http://github.com/redinger/validation_reflection":http://github.com/redinger/validation_reflection
+
 *Client-side validations* that is compatible with Formtastic markup:
 "http://github.com/grimen/validatious-on-rails":http://github.com/grimen/validatious-on-rails
