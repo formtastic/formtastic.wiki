@@ -14,5 +14,3 @@ Some relevant and useful additions:
 
 *Client-side validations* that is compatible with Formtastic markup:
 "http://github.com/grimen/validatious-on-rails":http://github.com/grimen/validatious-on-rails
-
-*Formtastic TMBundle* for TextMate "http://github.com/grimen/formtastic_tmbundle":http://github.com/grimen/formtastic_tmbundle
