@@ -58,3 +58,6 @@ In the event you get an "Undefined Method semantic_form_for" error, there's usua
 2. You haven't restarted your server after adding the gem to your environment (or after installing as a plugin)
 3. You've specified the order your plugins should load in environment.rb with @config.plugins@, but haven't included Formtastic in the list
 
+h2. What's up with the justinfrench-formtastic gem?
+
+That's from back when GitHub was building gems. Ignore it, you want the plain old formtastic gem.
