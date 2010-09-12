@@ -1,6 +1,6 @@
 _If you've got a question, please don't add it here, please join the "Google Group":http://groups.google.com.au/group/formtastic and have a discussion with the community developers and users!_
 
-<a name="links"></a> <h2>Reference Links</h2>
+<a name="links"></a>
 
 h2. Why do you use @<ol>@ and @<li>@ tags?
 
