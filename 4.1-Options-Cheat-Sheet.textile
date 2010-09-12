@@ -8,6 +8,12 @@ h2. Formtastic Options: Cheat Sheet
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
 <br>
 
+<h4> @semantic_form_remote_for@ or @semantic_remote_form_for@ </h4> 
+
+* pending ...
+<br>
+
+
 h4. @inputs@ or @input_field_set@
 
 * _Formtastic Fieldset's Legend Title String_
