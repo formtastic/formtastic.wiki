@@ -18,7 +18,7 @@ are placed in a partial file:
  _form.html.erb 
 </pre>
 
-in a Rails root folder "shared_partials" which in combination with the Rails MVC files and applied migrations files renders this "HTML form":http://wiki.github.com/justinfrench/formtastic/8-example-rendered-html
+in a Rails root folder "shared_partials" which in combination with the Rails MVC files and applied migrations files renders this "HTML form":http://wiki.github.com/justinfrench/formtastic/71-example-rendered-html
 
 <h4>Controller Action New</h4>
 
