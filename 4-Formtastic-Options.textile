@@ -1,7 +1,8 @@
-h2. Formtastic's Form Options
-
-<br>
 <a name="rails_options"></a>
+
+h2. Formtastic's Form Options
+<br>
+
 Formtastic does not change any of the standard Rails form inputs, so you can still use them as expected (even mix and match). For example:
 
 <pre>
@@ -74,6 +75,8 @@ renders both the the fieldset HTML tag with its tag attributes and the HTML Lege
     ...
 </fieldset>
 </pre>
+
+<a name="input_options"></a>
 
 h2. input options:
 <br>
