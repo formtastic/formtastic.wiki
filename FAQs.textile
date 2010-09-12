@@ -53,7 +53,3 @@ If you don't want to use an XHTML doctype, you'll have to try one of the many ot
 h2. What's with the deprecation warnings for the JustinFrench:: namespace?
 
 Search for 'JustinFrench::' in your code base (probably just in your initializer for configuration options) and delete them.  We moved out of this namespace a while back, and pretty soon we'll be deleting it all.
-
-h2. Are you putting a gem up on Gemcutter?
-
-Yup, probably the 0.9 release (effectively the 1.0 release candidate).
