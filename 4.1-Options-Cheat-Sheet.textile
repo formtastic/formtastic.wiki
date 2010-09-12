@@ -4,8 +4,12 @@ h2. Formtastic Options Cheat Sheet
 ** :url => a_custom_path
 **  :html => {:method => :get, :name => "a_name_for_the_form"}
 
-* @input@ Options
-
 * @inputs@ Options
+** *Formtastic*
+*** option
+** *HTML fieldset and legend attributes*
+*** option
+
+* @input@ Options
 
 * @buttons@ Options
