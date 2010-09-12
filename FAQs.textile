@@ -55,6 +55,6 @@ h2. How do I fix "Undefined Method `semantic_form_for'"?
 In the event you get an "Undefined Method semantic_form_for" error, there's usually three reasons for this happening:
 
 1. You haven't specified the gem in your environment.rb (@config.gem 'formtastic', :source => 'http://gemcutter.org'@)
-2. You haven't restarted your browser after adding the gem to your environment (or after installing as a plugin)
+2. You haven't restarted your server after adding the gem to your environment (or after installing as a plugin)
 3. You've specified the order your plugins should load in environment.rb with @config.plugins@, but haven't included Formtastic in the list
 
