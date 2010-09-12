@@ -22,7 +22,7 @@ The formtastic.rb file is used to override Formtastic's SemanticFormBuilder clas
 @@default_text_area_height = 20
 </pre>
 
-This default class variable, and others, can be overridden by editing the file @config/initializers/formtastic.rb@ to remove the appropriate comment character (#) and assign a different default value for, in this example, the number of displayed textarea lines which has been changed from Formtastic's default of 20 to 5. 
+This default class variable, and others, can be overridden by editing the file @config/initializers/formtastic.rb@ to remove the appropriate comment character (#) and assign a different default value. In this example, the number of displayed textarea lines has been changed from Formtastic's default of 20 to 5. 
 
 <pre>
 ...
