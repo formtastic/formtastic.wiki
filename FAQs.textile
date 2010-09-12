@@ -49,3 +49,11 @@ h2. The supplied stylesheet is all wonky in my browser, what's up with that?
 Right now, that stylesheet uses on a common "clearfix" float clearing method that relies on an XHTML HTML document layout (specifically, it relies on an xmlns attribute on the HTML tag).  So, if the default stylesheet looks hideous, the first thing to try would be a well-formed XHTML document template that includes the xmlns attribute.
 
 If you don't want to use an XHTML doctype, you'll have to try one of the many other clearing techniques which I'm sure Google can help you find, then edit or add to the CSS.
+
+h2. What's with the deprecation warnings for the JustinFrench:: namespace?
+
+Search for 'JustinFrench::' in your code base (probably just in your initializer for configuration options) and delete them.  We moved out of this namespace a while back, and pretty soon we'll be deleting it all.
+
+h2. Are you putting a gem up on Gemcutter?
+
+Yup, probably the 0.9 release (effectively the 1.0 release candidate).
