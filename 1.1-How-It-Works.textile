@@ -32,7 +32,7 @@ Book(id: integer, title: string, description: text, still_in_print: boolean,
  updated_at: datetime)
 </pre>
 
-The listing shows that the instance variable @book is an object of the model class Book which. So @book via the Book model and Active Record gives access to the books table's column names and data types. 
+The listing shows that the instance variable @book is an object of the model class Book. So @book via the Book model and Active Record gives access to the books table's column names and data types. 
 
 Formtastic, through the model object @book, can cobble together the HTML form inputs by data type and label each input with the corresponding table column name.
 
