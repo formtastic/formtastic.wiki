@@ -53,7 +53,7 @@ The above code blocks using either :name or :title will render the legend tag as
 
 h4. HTML fieldset and legend attributes
 
-All other valid *inputs options* are used to set HTML  fieldset and legend attributes. A list of the standard and event attributes for the HTML fieldset tag "can be found here":http://www.w3schools.com/tags/tag_fieldset.asp . 
+All other valid *inputs options* are used to set HTML  fieldset and legend attributes. A list of the standard and event attributes for the HTML fieldset tag "can be found here":http://www.w3schools.com/tags/tag_fieldset.asp and for the HTML legend tag "can be found here":http://www.w3schools.com/tags/tag_legend.asp . 
 
 For example, this *inputs* and legend and fieldset options:
 
