@@ -43,3 +43,9 @@ There's plenty of element, class and id hooks in the markup (and you can add mor
 h2. What about pretty buttons?
 
 One day, maybe.
+
+h2. The supplied stylesheet is all wonky in my browser, what's up with that?
+
+Right now, that stylesheet uses on a common "clearfix" float clearing method that relies on an XHTML HTML document layout (specifically, it relies on an xmlns attribute on the HTML tag).  So, if the default stylesheet looks hideous, the first thing to try would be a well-formed XHTML document template that includes the xmlns attribute.
+
+If you don't want to use an XHTML doctype, you'll have to try one of the many other clearing techniques which I'm sure Google can help you find, then edit or add to the CSS.
