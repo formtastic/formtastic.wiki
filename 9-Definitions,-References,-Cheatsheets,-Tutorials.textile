@@ -118,7 +118,7 @@ h4. Misc
 
 Michael Guterl wrote about "extending formtastic with a sprinkle of jQuery":http://diminishing.org/?p=116 it briefly shows how to construct additional input elements using :as.
 
-Jésus Lopes wrote a "blog post in pt-BR": http://jlopes.zigotto.com.br/rails/formularios-com-formtastic
+Jésus Lopes wrote a "blog post in pt-BR":http://jlopes.zigotto.com.br/rails/formularios-com-formtastic
 
 <a name="cheatsheets"></a>
 <h2>Cheatsheets</h2>
