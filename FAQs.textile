@@ -52,6 +52,8 @@ Right now, that stylesheet uses on a common "clearfix" float clearing method tha
 
 If you don't want to use an XHTML doctype, you'll have to try one of the many other clearing techniques which I'm sure Google can help you find, then edit or add to the CSS.
 
+Since Rails 3 (and everyone else) is moving away from XHTML towards HTML5 (or even HTML4), Formtastic will move this way soon too.
+
 h2. How do I fix "Undefined Method `semantic_form_for'"?
 
 In the event you get an "Undefined Method semantic_form_for" error, there's usually three reasons for this happening:
