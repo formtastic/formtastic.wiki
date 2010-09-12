@@ -15,7 +15,8 @@ Formtastic does not change any of the standard Rails form inputs, so you can sti
 
 <a name="inputs_options"></a>
 
-h2. inputs options (Alias: input_field_set)
+h2. inputs options  - alias: input_field_set
+<br>
 
 h4. Legend Tag 
 
@@ -52,7 +53,7 @@ The above code blocks using either :name or :title will render the legend tag as
 
 h4. HTML fieldset and legend attributes
 
-All other valid *inputs options* are used to set HTML  fieldset and legend attributes.
+All other valid *inputs options* are used to set HTML  fieldset tag and legend tag attributes.
 
 * "HTML fieldset tag attributes":http://www.w3schools.com/tags/tag_fieldset.asp
 * "HTML legend tag arrtibutes":http://www.w3schools.com/tags/tag_legend.asp . 
