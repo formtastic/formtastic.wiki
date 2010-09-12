@@ -69,7 +69,7 @@ For example, this *inputs* and legend and fieldset options:
 renders both the the fieldset HTML tag with its tag attributes and the HTML Legend tag :
 
 <pre>
-<fieldset class="a_class_name" id="an_Id_name" onclick="a_js_script_on_click_event" style="border:red solid 1px;">
+<fieldset class="a_class_name" id="an_id_name" onclick="a_js_script_on_click_event" style="border:red solid 1px;">
     <legend><span>Add a Book</span></legend>
     ...
 </fieldset>
