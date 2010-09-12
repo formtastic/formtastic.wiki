@@ -18,7 +18,7 @@ The example book database assumes the following:
 * A book can have one or more authors and an author can have written one or more books - a has_and_belongs_to_many (habtm) association that is mediated by the intermediate join table authors_books.
 * a book can come in many format types and a format type can exist for many books - another habtm association mediated by the join table books_format_types.
 
-The Formtastic code block shown above in combination with these Rails "partial, views, models and tables":https://github.com/dennismajor1/formtastic/wikis/7-example-code  renders this "HTML":https://github.com/dennismajor1/formtastic/wikis/8-example-rendered-html output. 
+The Formtastic code block shown above in combination with these Rails "partial, views, models and tables":http://wiki.github.com/justinfrench/formtastic/7-example-code  renders this "HTML":https://github.com/dennismajor1/formtastic/wikis/8-example-rendered-html output. 
 
 h4. Points Worth Noting
 
