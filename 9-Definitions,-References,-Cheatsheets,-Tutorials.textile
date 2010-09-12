@@ -1,9 +1,7 @@
 h2. Index
 
 <a href="#links">Reference Links</a>
-<a href="#meta">Metaprogramming </a>
-<a href="#domain">Domain Specific Language</a>
-<a href="#dom">Document Object Model (DOM)</a>
+<a href="#definitions">Definitions</a>
 <a href="#tutorials">Tutorials</a>
 <a href="#cheatsheets">Cheatsheets</a>
 
@@ -22,19 +20,20 @@ h2. Index
 * "W3schools.com : Legends":http://www.w3schools.com/tags/tag_legend.asp
 * "W3schools.com : Submit Button":http://www.w3schools.com/tags/tag_button.asp
 
-<a name="meta"></a> <h2>Metaprogramming </h2>
+<a name="definitions"></a> <h2>Definitions</h2>
 
+<a name="meta"></a> <h4>Metaprogramming </h4>
 Metaprogramming is the writing of computer programs that write or manipulate other programs (or themselves) as their data, or that do part of the work at compile time that would otherwise be done at runtime. In many cases, this allows programmers to get more done in the same amount of time as they would take to write all the code manually, or it gives programs greater flexibility to efficiently handle new situations without recompilation.
 
 ??"Wikipedia: Metaprogramming":http://en.wikipedia.org/wiki/Metaprogramming??
 
-<a name="domain"></a> <h2>Domain Specific Language (DSL)</h2>
+<a name="domain"></a> <h4>Domain Specific Language (DSL)</h4>
 
 In software development, a domain-specific language (DSL) is a programming language or specification language dedicated to a particular problem domain, a particular problem representation technique, and/or a particular solution technique. The concept isn't new—special-purpose programming languages and all kinds of modeling/specification languages have always existed, but the term has become more popular due to the rise of domain-specific modeling.
 
 ??"Wikipedia: Domain Specific Language":http://en.wikipedia.org/wiki/Domain-specific_language??
 
-<a name="dom"></a> <h2> Document Object Model (DOM)</h2>
+<a name="dom"></a> <h4> Document Object Model (DOM)</h4>
 
 The Document Object Model (DOM) is a cross-platform and language-independent convention for representing and interacting with objects in HTML, XHTML and XML documents. Aspects of the DOM (such as its "Elements") may be addressed and manipulated within the syntax of the programming language in use. The public interface of a DOM are specified in its Application Programming Interface (API).
 
