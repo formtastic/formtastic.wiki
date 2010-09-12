@@ -1,4 +1,21 @@
 Welcome to the Formtastic wiki!
 
-* [[In The Wild]] — if you're using Formtastic, let us know!
-* [[Wishlist]]
+h2. The README is awesome
+
+First place to look for info is the "Formtastic README":http://github.com/justinfrench/formtastic/tree 
+
+h2. There's now a Google Group
+
+If you have questions about using Formtastic, or would like to suggest new features, please join the "Formtastic Google Group":http://groups.google.com.au/group/formtastic
+
+h2. We're talking a bit about what will make it into 1.0
+
+Although poorly named, the [[Wishlist]] seems to be the place I'm keeping track of the suggestions right now.
+
+h2. If you're using Formtastic...
+
+Please let us know by adding a link to [[In The Wild]].
+
+h2. Donate your time (or your money)
+
+I love working on this plugin, but it'll be far more awesome with your help.  You can "donate money through pledgie":http://pledgie.org/campaigns/2178, but *your time is just as important*.  Rigorous testing on real projects is always appreciated, the wiki could use some tutorials or "getting started" guides, the documentation is good but could always be better, and you could always fork the project and start work on some new features.
