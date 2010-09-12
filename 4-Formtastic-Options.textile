@@ -13,6 +13,7 @@ Formtastic does not change any of the standard Rails form inputs, so you can sti
 </pre>
 
 <a name="inputs_options"></a>
+
 h2. inputs options
 
 Also known as: input_field_set
