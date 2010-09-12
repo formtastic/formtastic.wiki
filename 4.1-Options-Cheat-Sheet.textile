@@ -40,6 +40,8 @@ h4. input
 
 * @:collection@ - customizes the options available in the select by passing in a collection (an Array or Hash) 
 
+* @:prompt@ - by default, all select inputs will have a blank option at the top of the list. You can add a prompt with the :prompt option, or disable the blank option with :include_blank => false.
+
 * @:hint@ - provide some text to hint or help the user provide the correct information for a field
 
 * @:input_html@ - provide options that will be passed down to the generated input
