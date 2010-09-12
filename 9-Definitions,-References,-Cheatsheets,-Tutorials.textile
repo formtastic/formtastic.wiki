@@ -64,6 +64,41 @@ In software development, a domain-specific language (DSL) is a programming langu
 
 ??"Wikipedia: HTML Element":http://en.wikipedia.org/wiki/HTML_element??
 
+<a name="conditional_comments"></a> <h4> IE Conditional Comments</h4>
+
+<pre>
+<!--[if IE]>
+<![endif]-->
+
+<!--[if IE 5]>
+<![endif]-->
+
+<!--[if IE 5.0]>
+<![endif]-->
+
+<!--[if IE 5.5]>
+<![endif]-->
+
+<!--[if IE 6]>
+<![endif]-->
+
+<!--[if IE 7]>
+<![endif]-->
+
+<!--[if gte IE 5]>
+<![endif]-->
+
+<!--[if lt IE 6]>
+<![endif]-->
+
+<!--[if lte IE 5.5]>
+<![endif]-->
+
+<!--[if gt IE 6]>
+<![endif]-->
+</pre>
+
+
 <a name="meta"></a> <h4>Metaprogramming </h4>
 Metaprogramming is the writing of computer programs that write or manipulate other programs (or themselves) as their data, or that do part of the work at compile time that would otherwise be done at runtime. In many cases, this allows programmers to get more done in the same amount of time as they would take to write all the code manually, or it gives programs greater flexibility to efficiently handle new situations without recompilation.
 
