@@ -16,6 +16,7 @@ h4. @inputs@
 * _HTML fieldset attributes_
 ** Standard Attributes - @:class@, @: dir@, @ ,:id@,  @:lang, @:style@, @:title@, @:xml:lang@
 ** Event Attributes - @:onclick@, @:ondblclick@, @:onmousedown@, @:onmousemove@, @:onmouseout@, @:onmouseover@, @:onmouseup@, @:onkeydown@, @:onkeypress@, @:onkeyup@
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
 <br>
 
 h4. @input@
