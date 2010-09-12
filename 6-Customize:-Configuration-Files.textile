@@ -10,7 +10,7 @@ There are four files that can be used to configure Formtastic forms: a "YAML":ht
 * "config/initializers/formtastic.rb":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic.rb
 * "public/stylesheets/formtastic.css":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic.css
 * "public/stylesheets/formtastic_changes.css":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic_changes.css
-* "config/locales/en.yml":https://github.com/dennismajor1/formtastic/wikis/72-example-enyml or fr.yml or de.yml etc.
+* "config/locales/en.yml":http://wiki.github.com/justinfrench/formtastic/72-example-enyml or fr.yml or de.yml etc.
 
 After "installing the Formtastic gem":https://github.com/dennismajor1/formtastic/wikis/2-installation it is recommended that you run @./script/generate formtastic@ to copy the first three files listed above into your application.
 
