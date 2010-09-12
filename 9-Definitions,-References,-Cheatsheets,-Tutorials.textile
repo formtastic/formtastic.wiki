@@ -44,7 +44,7 @@ _We can set the width of ‘#inner’ (let’s say ‘width:20%’), but, being 
 
 _If @#inner@ is shorter than @#outer#@, all is well. However, if @#inner@ grows taller than it’s wrapping parent, it breaks through the bottom edge of @#outer@. It’s as if @#outer@ forgets it’s supposed to be keeping tabs on what @#inner@ is doing as soon as you float it._
 
-??"Above content extracted from Site Point Reference":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/??
+??"Above content extracted from Site Point WEB Design Reference":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/??
 
 <a name="dom"></a> <h4> Document Object Model (DOM)</h4>
 
