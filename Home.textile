@@ -1,8 +1,10 @@
-Welcome to the Formtastic wiki!
+h2. Welcome
+
+Formtastic is a Ruby on Rails form builder plugin with a sweet DSL to pump out semantically rich and accessible markup.  It's deliciously close to 1.0!
 
 h2. The README is awesome
 
-First place to look for info is the "Formtastic README":http://github.com/justinfrench/formtastic/tree 
+First place to look for info is the "Formtastic README":http://github.com/justinfrench/formtastic/tree and in this wiki, where I'm working on things like "Troubleshooting":http://wiki.github.com/justinfrench/formtastic/troubleshooting.
 
 h2. There's now a Google Group
 
