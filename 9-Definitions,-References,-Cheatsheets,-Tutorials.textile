@@ -25,18 +25,26 @@ h2. Index
 ** "W3schools.com : Submit Button":http://www.w3schools.com/tags/tag_button.asp
 
 * "Internationalization and localization - i18n":http://en.wikipedia.org/wiki/Internationalization_and_localization
+
 <a name="definitions"></a> <h2>Definitions</h2>
 
-<a name="meta"></a> <h4>Metaprogramming </h4>
-Metaprogramming is the writing of computer programs that write or manipulate other programs (or themselves) as their data, or that do part of the work at compile time that would otherwise be done at runtime. In many cases, this allows programmers to get more done in the same amount of time as they would take to write all the code manually, or it gives programs greater flexibility to efficiently handle new situations without recompilation.
+<a name="clearfix"></a> <h4> Clearfix</h4>
 
-??"Wikipedia: Metaprogramming":http://en.wikipedia.org/wiki/Metaprogramming??
+_One of the simplest and most common layout structures involves the placing of a small, set-width DIV — perhaps navigation, a quote or a bio — within a larger wrapping DIV that contains the remaining content. In a markup this might be something like:_
 
-<a name="domain"></a> <h4>Domain Specific Language (DSL)</h4>
+<pre>
+<div id="outer">
+ <div id="inner"> <h2>A Column</h2> </div>
+ <h1>Main Content</h1>
+ <p>Lorem ipsum</p>
+</div>
+</pre>
 
-In software development, a domain-specific language (DSL) is a programming language or specification language dedicated to a particular problem domain, a particular problem representation technique, and/or a particular solution technique. The concept isn't new—special-purpose programming languages and all kinds of modeling/specification languages have always existed, but the term has become more popular due to the rise of domain-specific modeling.
+_We can set the width of ‘#inner’ (let’s say ‘width:20%’), but, being a block level element, the main content will always wrap beneath, unless we float it (either left or right). Here our classic problem begins._
 
-??"Wikipedia: Domain Specific Language":http://en.wikipedia.org/wiki/Domain-specific_language??
+_If @#inner@ is shorter than @#outer#@, all is well. However, if @#inner@ grows taller than it’s wrapping parent, it breaks through the bottom edge of @#outer@. It’s as if @#outer@ forgets it’s supposed to be keeping tabs on what @#inner@ is doing as soon as you float it._
+
+??"Above content extracted from Site Point Reference":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/??
 
 <a name="dom"></a> <h4> Document Object Model (DOM)</h4>
 
@@ -44,11 +52,22 @@ The Document Object Model (DOM) is a cross-platform and language-independent con
 
 ??"Wikipedia: The Document Object Model":http://en.wikipedia.org/wiki/Document_Object_Model??
 
+<a name="domain"></a> <h4>Domain Specific Language (DSL)</h4>
+
+In software development, a domain-specific language (DSL) is a programming language or specification language dedicated to a particular problem domain, a particular problem representation technique, and/or a particular solution technique. The concept isn't new—special-purpose programming languages and all kinds of modeling/specification languages have always existed, but the term has become more popular due to the rise of domain-specific modeling.
+
+??"Wikipedia: Domain Specific Language":http://en.wikipedia.org/wiki/Domain-specific_language??
+
 <a name="html_tag"></a> <h4> HTML Root Element</h4>
 
 @<html>...</html>@ is the root element of an HTML document; all other elements are contained in this. The HTML element delimits the beginning and the end of an HTML document. Standardised in HTML 2.0; still current.
 
 ??"Wikipedia: HTML Element":http://en.wikipedia.org/wiki/HTML_element??
+
+<a name="meta"></a> <h4>Metaprogramming </h4>
+Metaprogramming is the writing of computer programs that write or manipulate other programs (or themselves) as their data, or that do part of the work at compile time that would otherwise be done at runtime. In many cases, this allows programmers to get more done in the same amount of time as they would take to write all the code manually, or it gives programs greater flexibility to efficiently handle new situations without recompilation.
+
+??"Wikipedia: Metaprogramming":http://en.wikipedia.org/wiki/Metaprogramming??
 
 <a name="tutorials"></a>
 
