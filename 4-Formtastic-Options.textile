@@ -15,9 +15,7 @@ Formtastic does not change any of the standard Rails form inputs, so you can sti
 
 <a name="inputs_options"></a>
 
-h2. inputs options
-
-Alias: input_field_set
+<h2>inputs options</h2>  (Alias: input_field_set)
 
 h4. Legend Tag 
 
