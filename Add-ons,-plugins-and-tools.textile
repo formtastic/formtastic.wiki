@@ -1,0 +1,13 @@
+Some relevant and useful additions:
+
+SASS-stylesheets - for even more pretty styled forms in all browsers (mixins for different form layouts, etc)
+http://github.com/activestylus/formtastic-sass
+
+TextMate-bundle for Formtastic:
+http://github.com/grimen/formtastic_tmbundle
+
+In-place editor for Formtastic:
+http://github.com/rubymood/jintastic
+
+Client-side validations that is compatible with Formtastic markup (warning: shameless self-promotion):
+http://github.com/grimen/validatious-on-rails
