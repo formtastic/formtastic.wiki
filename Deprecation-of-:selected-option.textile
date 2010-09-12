@@ -32,4 +32,4 @@ Maybe we're missing something cool in ActiveRecord. Maybe you have an insane. Pl
 
 h3. What to do instead
 
-There's two options.  Either use an @after_initialize@ block in your model, or set-up the default values just after you instantiate your object in the controller.  Full examples of both coming soon.
+There's two options.  Either use an @after_initialize@ block in your model, or set-up the default values just after you instantiate your object in the controller.  Full examples of both coming soon. 
