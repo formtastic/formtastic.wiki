@@ -42,7 +42,7 @@ There's plenty of element, class and id hooks in the markup (and you can add mor
 
 h2. What about pretty buttons?
 
-One day, maybe.
+Working on it.
 
 h2. The supplied stylesheet is all wonky in my browser, what's up with that?
 
@@ -50,6 +50,11 @@ Right now, that stylesheet uses on a common "clearfix" float clearing method tha
 
 If you don't want to use an XHTML doctype, you'll have to try one of the many other clearing techniques which I'm sure Google can help you find, then edit or add to the CSS.
 
-h2. What's with the deprecation warnings for the JustinFrench:: namespace?
+h2. How do I fix "Undefined Method `semantic_form_for'"?
 
-Search for 'JustinFrench::' in your code base (probably just in your initializer for configuration options) and delete them.  We moved out of this namespace a while back, and pretty soon we'll be deleting it all.
+In the event you get an "Undefined Method semantic_form_for" error, there's usually three reasons for this happening:
+
+1. You haven't specified the gem in your environment.rb (@config.gem 'formtastic', :source => 'http://gemcutter.org'@)
+2. You haven't restarted your browser after adding the gem to your environment (or after installing as a plugin)
+3. You've specified the order your plugins should load in environment.rb with @config.plugins@, but haven't included Formtastic in the list
+
