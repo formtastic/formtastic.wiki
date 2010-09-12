@@ -94,40 +94,51 @@ h4. List of All input Options
 * @:value_method@ - provides the same customization of the value attribute of each option tag
 * @:wrapper_html@ - provide options that will be passed down to the li wrapper
 
-h4. Bare Bones Example - one input field and no options
+h4. Bare Bones Example - two input fields and no options
 
-In this example, only one model attribute (the book title) is going to be rendered into HTML by the form.input method call with no input options.
+In this example, only two model attributes (the book title and a free form rating string) are going to be rendered into HTML by the form.input method call with no input options.
 
 <pre>
 <% semantic_form_for @book do |form| %>
-  <% form.inputs do -%>
-    <%= form.input :title %>
-  <% end %>
-<% end %></pre>
+    <%= form.inputs %>
+    <%= form.buttons %>
+<% end %>
+</pre>
 
 Resultant HTML:
 
 <pre>
 <form action="/books" class="formtastic book" id="new_book" method="post">
   <div style="margin:0;padding:0;display:inline">
-     <input name="authenticity_token" type="hidden" value="VrZh4QJpzCSB2D6UBMUJQC2hNsUb2aawPpN8MCKk9lM=" />
-  </div> 
+    <input name="authenticity_token" type="hidden" value="UGjDnQCLHrqZ8TUqysSDHd3ID8dgNPeYrLASifgYJCg=">
+  </div>
   <fieldset class="inputs">
     <ol>
       <li class="string required" id="book_title_input">
         <label for="book_title">
           Title<abbr title="required">*</abbr>
-       </label>
-       <input id="book_title" maxlength="255" name="book[title]" size="50" type="text" />
-     </li> 
-   </ol>
-  </fieldset> 
-</form> 
+        </label>
+        <input id="book_title" maxlength="255" name="book[title]" size="50" type="text">
+      </li>
+      <li class="string required" id="book_rating_input">
+        <label for="book_rating">
+          Rating<abbr title="required">*</abbr>
+        </label>
+        <input id="book_rating" maxlength="255" name="book[rating]" size="50" type="text">
+      </li></ol></fieldset>
+    <fieldset class="buttons">
+      <ol>
+        <li class="commit">
+          <input class="create" id="book_submit" name="commit" type="submit" value="Create Book">
+        </li>
+      </ol>
+    </fieldset>
+</form>
 </pre>
 
-h4. Same Example - But Add in All the Available input Options
+h4. Same Example But With All Available input Options Applied
 
-Now the same code block but with all the options included. 
+Now the same code block but with all the options included. The @rating@ input has been changed from an HTML text type input to a select input by applying the Formtastic input @:collection@ option. 
 
 <pre>
 <% semantic_form_for @book do |form| %>
@@ -139,46 +150,80 @@ Now the same code block but with all the options included.
         :required => false,
         :input_html => {:style => 'color:white;background:blue;'},
         :wrapper_html => {:style => 'border: red solid 2px;'}  %>
-  <% end %>
-<% end %>
-</pre>
+        <%= form.input :rating, :collection => ["Good", "Bad", "Indifferent"] %>
+   <% end %>
+   <%= form.buttons %>
+<% end %></pre>
 
 Some points to note:
 
 * In the case of the options :input_html  and :wrapper_html, the HTML attribute being used is "style" for both the HTML "input tag":http://www.w3schools.com/tags/tag_input.asp and the HTML "li tag":http://www.w3schools.com/tags/tag_li.asp tags.
 
-* For demonstration purposes only,  we've forced the book model attribute "title", which is a string type and should be rendered as the HTML , *input type="text"* to instead be rendered as a HTML *input type="textarea"* using the option *:as => 'text'*. Since the MySQL table field is limited to 255 characters an appropriate warning is given using the *:hints option* that only 255 characters will be stored.
+* For demonstration purposes only,  we've forced the book model attribute @title@, which is a string type and would be rendered as the HTML , @input type="text"@ to instead be rendered as a HTML @input type="textarea"@ using the option @:as => 'text'@. Since the MySQL table field is a varchar that's limited to 255 characters, an appropriate warning is given using the @:hints option@ that only 255 characters will be stored.
 
 * The title field is no longer tagged with an asterisk as being required and as a result the generated HTML no longer contains @<abbr title="required">*</abbr>@
 
-* Finally, in-line CSS is generally not a good idea and the end user being able to save a blank record is definitely a bad idea - the example, however, is convenient, compact and demonstrates all the options.
+* The rating attribute was a simple free form input of type text field and now through the option @:collection@ it displays a set of fixed option labels and values via a select input.
+
+* Finally, in-line CSS is generally not a good idea nor is the end user being able to save a blank record - the example, however, is convenient, compact and demonstrates all the options.
 
 The resultant form HTML is now:
 
 <pre>
-<form action="/books" class="formtastic book" id="new_book" method="post">
-  <div style="margin:0;padding:0;display:inline">
-    <input name="authenticity_token" type="hidden" value="VrZh4QJpzCSB2D6UBMUJQC2hNsUb2aawPpN8MCKk9lM=" />
-  </div> 
-  <fieldset class="inputs">
-    <ol>
-      <li class="text optional" id="book_title_input" style="border: red solid 2px;">
-        <label for="book_title">
-          Book's Title:
-        </label>
-        <textarea cols="40" id="book_title" name="book[title]" rows="20" style="color:white;background:blue;">
-        </textarea> 
-        <p class="inline-hints">
-           Hey - no more than 255 characters can be input!!!
-        </p>
-      </li> 
-    </ol>
- </fieldset> 
-</form> 
+<form action="/books" class="formtastic book" id="new_book" method="post"><div style="margin:0;padding:0;display:inline"><input name="authenticity_token" type="hidden" value="UGjDnQCLHrqZ8TUqysSDHd3ID8dgNPeYrLASifgYJCg="></div>
+<fieldset class="inputs">
+<ol>
+
+<li class="text optional" id="book_title_input" style="border: red solid 2px;">
+<label for="book_title">
+  Book's Title:
+</label>
+<textarea cols="40" id="book_title" name="book[title]" rows="20" style="color:white;background:blue;"></textarea>
+<p class="inline-hints">Hey - no more than 255 characters can be input!!!</p>
+</li>
+
+<li class="select required" id="book_rating_input">
+<label for="book_rating">
+  Rating<abbr title="required">*</abbr>
+</label>
+<select id="book_rating" name="book[rating]"><option value=""></option>
+<option value="Good">Good</option>
+<option value="Bad">Bad</option>
+<option value="Indifferent">Indifferent</option>
+</select>
+</li>
+
+</ol>
+</fieldset>
+
+<fieldset class="buttons">
+<ol>
+
+<li class="commit">
+<input class="create" id="book_submit" name="commit" type="submit" value="Create Book"> 
+</li>
+
+</ol>
+</fieldset>
+
+</form>
 </pre>
 
-h2. buttons  options
+h2. buttons  options - alias: button_field_set
 
-also known as: button_field_set
+@<%= form.buttons %>@ creates a submit input tag with the value "Save [model name]" (for existing records) or "Create [model name]" (for new records).
+
+The value of the button label text can be overridden as follows:
+@<%= form.commit_button "Go" %>@
+or
+ @<%= form.commit_button :label => "Go" %>@
+which produces this HTML:
+@<input name="commit" type="submit" value="Go" class="{create|update|submit}" />@
+
+You can also pass html attributes to the button input, with or without the button text:
+
+@<%= form.commit_button :class => "pretty" %>@
+is rendered as:
+@<input name="commit" type="submit" value="Save Post" class="pretty {create|update|submit}" />@
 
 See *inputs options* for html attributes and special options
