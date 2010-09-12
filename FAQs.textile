@@ -1,0 +1,45 @@
+_If you've got a question, please don't add it here, please join the Google Group and have a discussion with the community developers and users!_
+
+h2. Why do you use @<ol>@ and @<li>@ tags?
+
+I want _more_ markup in my forms — I want wrappers, containers, classes and ids on everything.  I want standardised, flexible markup that can be used to achieve all kinds of visual treatments and solve all kinds of design problems.  Minimalist markup (the bare essentials required to achieve the visual effect) may be preferred by some, but not by me, and I'm (mostly) building this for me.
+
+One of the things I want in my markup is a wrapper around the elements that make up one of the inputs on the page (the label, the input, the hints, the inline error messages, etc).  I used to use divs to achieve this, other well respected people have recommended the use paragraphs, spans, definition lists and much more for the same goal.
+
+After seeing Aaron's "Learning to Love Forms":http://www.slideshare.net/AaronGustafson/learning-to-love-forms-web-directions-south-07 presentation at Web Directions, ordered lists started to grow on me.  I know a bunch of people are using ordered lists for all kinds of content that really isn't a list so that it can be "semantically rich", but compared to a div or a paragraph or a table or a definition list, an ordered list seemed like a great candidate.
+
+After _hearing_ what a screen reader actually sounded like when it announced "a form with a list of five items", ordered lists _really_ made sense to me.  A div, a paragraph and a list item are all just block elements that can be styled to look _identical_ in visual browsers, but the accessibility pay-offs of choosing something that can assist non-visual browsers are _huge_.
+
+Thinking about it a bit later on, I was completing a paper-based form that said things like "if you answered no, proceed to question 11", which seals the deal for me — a _list of questions to be completed in a form_ is a valid way to approach the markup of a form.
+
+We don't all have to agree, but that's why Formtastic uses ordered lists, and that's how it's going to be for the 1.0 release (soon, soon).
+
+*However...*
+
+This has been the hottest topic and absolutely the most frequently asked question since I published the code.  Inexperienced HTML/CSS authors _freak out_ when they have to override the browser's default presentation of a list, and experienced authors _freak out_ because they have a different opinion on what tags and markup should be used.
+
+Both of these have been huge barriers to entry.  There are forks where people have moved the ol and li tags into preferences that can be changed by the author.  There are forks where people have changed the markup to suit their needs (you can too).  But the most impressive fork I've seen so far will be the inspiration for Formtastic 2.0.
+
+We're going to *try* to move the markup logic out of Ruby, shifting it into partials which can use regular HTML and ERB to define what sort of markup is used for any given input.  The best bit is that we'll be able to have _default_ partials in the Formtastic plugin folder, and anyone will be able to override some of all of those partials in their app/views/ directory to suit their own needs, thanks to the way Rails handles plugins and view load paths with "engines".
+
+I haven't really decided if I'll stick with the ordered lists or go for something more generic with a lower barrier to entry (like divs), but it'll take just a few minutes to shape the markup around your needs either way, and I imagine we'll be able to figure out themes and all sorts of stuff like that down the road.
+
+There's some other *huge* advantages (like your own custom inputs on-the-fly that suit your application), so I'm really excited.
+
+It'll be awesome, but you'll have to wait a bit!
+
+h2. Sometimes I get an orphaned @<li>@, what's up with that?
+
+All @<%= f.input(...) %>@ calls need to be inside an @<% f.inputs do %>...<% end %>@ block, which sets up a @<fieldset>@ and @<ol>@ wrapping around the inputs it contains. 
+
+h2. What about custom inputs?
+
+This will be part of 2.0 when we (hopefully) move to partials-based input markup.  In the meantime, you can fork the code and add in whatever you want!
+
+h2. What about Javascript?
+
+There's plenty of element, class and id hooks in the markup (and you can add more) for you to write your own event-driven Javascript, but there'll be nothing in 1.0, mainly because I want to actually ship a polished 1.0, and partly because there's a bunch of decisions to be made about Javascript libraries, etc.
+
+h2. What about pretty buttons?
+
+One day, maybe.
