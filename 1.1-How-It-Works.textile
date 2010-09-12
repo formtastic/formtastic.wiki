@@ -70,7 +70,7 @@ A good question since the publishers table could have many columns. This is wher
 
 For associated tables (publishers, authors and format_types in the example), the convention is that Formtastic looks for a column with one of the following names: @to_label, display_name, full_name, name, title, username, login and value@. Any column with one of these names is used to populate the labels within the select input.
 
-If you check, the rendered HTML only one select input is created and it's for the @belongs_to@ association with the @Publisher@ model. There are no multi-selects,  rendered for the habtm associations with the @authors@ and @format_types@ models.
+If you check the rendered HTML, only one select input is created and it's for the @belongs_to@ association with the @Publisher@ model. There are no multi-selects,  rendered for the habtm associations with the @authors@ and @format_types@ models.
 
 In order to have the Formtastic code block include the @authors@ and @format_types@ as multi-select inputs, there is a requirement to explicitly identify which @Book@ model attributes include in the rendered form and, as well as, _which habtm associated models to include_.  
 
