@@ -1,6 +1,6 @@
 h2. About
 
-This wiki help (a work in progress) will try to provide enough content and examples to be of use to those who are relatively new to Ruby, Rails and Formtastic. Someone with a good understanding of Ruby and Rails may want go directly to the "Formtastic RDoc":http://rdoc.info/projects/justinfrench/formtastic which is well documented, up to date and provides a good amount of Formtastic usage information via the class and method lists.
+The Formtastic wiki will try to provide sufficient content and examples to be of use to everyone - including those who are new to both Rails and Formtastic. Anyone who has a good understanding of both Ruby and Rails may want go directly to the "Formtastic RDoc":http://rdoc.info/projects/justinfrench/formtastic since it is kept up to date and does an excellent job of documenting how to use Formtastic.
 
 h2. Formatastic: A DSL
 
