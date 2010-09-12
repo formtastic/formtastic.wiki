@@ -138,7 +138,7 @@ Javascript can also be used to selectively load external css files based on brow
 
 <a name="Example"></a>
 
-h4. CSS Customization Examples
+h4. CSS Customization Example
 
 This sub-section reviews a Formtastic css customization example.
 
