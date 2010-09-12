@@ -3,7 +3,7 @@ Formtastic's rendering of forms can be customized in two ways:
 * configuration files
 * method options
 
-_This section reviews configuration files._ Configuration files, in combination with Formtastic's "feature  set,":http://wiki.github.com/justinfrench/formtastic/1-about#feature_set are a great way to apply form standards and best practices and, in that way, enhance the quality of the user interface.   
+_This section reviews configuration files._ Configuration files, in combination with Formtastic's "feature  set,":http://wiki.github.com/justinfrench/formtastic/1-about#feature_set are a great way to apply form standards and best practices. and enhance the quality and consistency of the user interface.   
 
 There are four files that can be used to configure Formtastic forms: a "YAML":http://ruby-doc.org/core/classes/YAML.html file, two CSS files and one Formtastic config file. By file name and location they are: 
 
