@@ -68,4 +68,4 @@ or you can use the formtastic formtastic_stylesheet_link_tag()  method in combin
 
 Here's some further information about Rails "layouts and asset tags.":http://guides.rails.info/layouts_and_rendering.html#asset-tags 
 
-Formtastic renders form inputs as ordered lists and the CSS styling applied to those lists focuses on the use of the CSS float property to a large extent. The reasons for both these design choices are cover in a separate section dedicated to Formtastic form styling.
+Formtastic renders form inputs as ordered lists and the CSS styling applied to those lists focuses on the use of the CSS float property to a large extent. The reasons for both these design choices are covered in a separate section dedicated to Formtastic form styling.
