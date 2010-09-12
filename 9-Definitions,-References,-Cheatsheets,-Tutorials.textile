@@ -7,7 +7,7 @@ h2. Index
 <a href="#tutorials">Tutorials</a>
 <a href="#cheatsheets">Cheatsheets</a>
 
-<a name="meta"></a> <h2>Reference Links</h2>
+<a name="links"></a> <h2>Reference Links</h2>
 
 * "Formtastic RDoc Documentation":http://rdoc.info/projects/justinfrench/formtastic
 * "Learning to Love Forms":http://www.slideshare.net/AaronGustafson/learning-to-love-forms-web-directions-south-07
