@@ -28,6 +28,7 @@ h4. @input@
 ** by naming the correct method to call on each object in the collection as a symbol (:name, :login, etc)
 ** by passing a Proc that will be called on each object in the collection, allowing you to use helpers or multiple model attributes together
 * @:required@ - specify if the column is required (true) or not (false)
+* @:value_method@ - provides the same customization of the value attribute of each option tag
 * @:wrapper_html@ - provide options that will be passed down to the li wrapper
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
 <br>
