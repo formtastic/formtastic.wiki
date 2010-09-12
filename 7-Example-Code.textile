@@ -1,7 +1,7 @@
 h2. Prototyping with Quick Forms
 <br>
 
-<h4>Formtastic Code</h4>
+<h4>Rails and Formtastic Code Example</h4>
 
 Four lines of Formtastic code
 
@@ -18,7 +18,18 @@ are placed in a partial file:
  _form.html.erb 
 </pre>
 
-in a Rails root folder "shared_partials" which allows for these compact and "dry" view files
+in a Rails root folder "shared_partials" which in combination with the Rails MVC files and applied migrations files renders this "HTML form":https://github.com/dennismajor1/formtastic/wikis/8-example-rendered-html
+
+<h4>Controller Action New</h4>
+
+<pre>
+  def new
+    @book = Book.new
+    respond_to do |format|
+      format.html # new.html.erb
+    end
+  end
+</pre>
 
 <h4>New View</h4>
 
@@ -33,7 +44,6 @@ in a Rails root folder "shared_partials" which allows for these compact and "dry
 <h1>Edit a Book</h1>
 <%= render(:partial => '../shared_partials/form') %>
 </pre>
-
 
 <h4>Models</h4>
 
@@ -125,6 +135,8 @@ class CreateJoinAuthorsBooks < ActiveRecord::Migration
       t.integer :author_id
       t.integer :book_id
     end
+    add_index :authors_books, [:author_id, :book_id], :unique => true
+    add_index :authors_books, :book_id, :unique => false
   end
 
   def self.down
@@ -155,6 +167,8 @@ class CreateJoinBooksFormatTypes < ActiveRecord::Migration
       t.integer :book_id
       t.integer :format_type_id
     end
+    add_index :books_format_types, [:book_id, :format_type_id], :unique => true
+    add_index :books_format_types, :format_type_id, :unique => false
   end
 
   def self.down
