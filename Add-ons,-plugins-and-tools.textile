@@ -9,5 +9,5 @@ Some relevant and useful additions:
 *In-place editor* for Formtastic:
 "http://github.com/rubymood/jintastic":http://github.com/rubymood/jintastic
 
-*Client-side validations* that is compatible with Formtastic markup (warning: shameless self-promotion):
+*Client-side validations* that is compatible with Formtastic markup:
 "http://github.com/grimen/validatious-on-rails":http://github.com/grimen/validatious-on-rails
