@@ -222,6 +222,7 @@ The resultant form HTML is now:
 </pre>
 
 <a name="buttons"></a>
+
 h2. buttons  options - alias: button_field_set
 
 @<%= form.buttons %>@ creates a submit input tag with the value "Save [model name]" (for existing records) or "Create [model name]" (for new records).
