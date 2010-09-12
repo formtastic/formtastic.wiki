@@ -1,6 +1,6 @@
 h2. About
 
-The purpose of this wiki is to provide sufficient content and examples for anyone who would like to use the Formtastic gem.  Those with a good understanding of Ruby and Rails may find the "Formtastic Inputs Section":http://wiki.github.com/justinfrench/formtastic/3-formtastic-inputs , the "Formtastic Options Section":http://wiki.github.com/justinfrench/formtastic/4-formtastic-options and the "Formtastic RDoc":http://rdoc.info/projects/justinfrench/formtastic provide enough information to begin to use Formtastic.
+This wiki provide help topics and examples for the Formtastic gem.  A quick review of Formtastic can be is available by viewing "Formtastic Inputs Section":http://wiki.github.com/justinfrench/formtastic/3-formtastic-inputs , the "Formtastic Options Section":http://wiki.github.com/justinfrench/formtastic/4-formtastic-options and the "Formtastic RDoc":http://rdoc.info/projects/justinfrench/formtastic provide enough information to begin to use Formtastic.
 
 h2. Formatastic: A DSL
 
