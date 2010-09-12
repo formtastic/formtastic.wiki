@@ -14,7 +14,7 @@ h4. @inputs@
 ** :name or :title
 
 * _HTML fieldset and legend attributes_
-** option
+** pending ...
 
 h4. @input@
 <br>
