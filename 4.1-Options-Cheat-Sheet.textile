@@ -6,7 +6,7 @@ h2. Formtastic Options: Cheat Sheet
 * :url
 * :html
 
-<a href=":http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
+<a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
 
 h4. @inputs@
 
