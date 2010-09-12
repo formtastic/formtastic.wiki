@@ -58,7 +58,7 @@ All other valid *inputs options* are used to set HTML  fieldset and legend attri
 * "HTML fieldset tag attributes":http://www.w3schools.com/tags/tag_fieldset.asp
 * "HTML legend tag arrtibutes":http://www.w3schools.com/tags/tag_legend.asp . 
 
-For example, this *inputs* and legend and fieldset options:
+For example, this *inputs* and HTML legend and fieldset tag attribute options:
 
 <pre>
 <%= form.inputs :id => 'an_id_name', :class => 'a_class_came',
@@ -66,7 +66,7 @@ For example, this *inputs* and legend and fieldset options:
 :title => "Add a Book", :style => "border:red solid 1px;" %>
 </pre>
 
-renders both the the fieldset HTML tag with its tag attributes and the HTML Legend tag :
+renders both the the fieldset HTML tag along with its its tag attributes and the HTML Legend tag :
 
 <pre>
 <fieldset class="a_class_name" id="an_Id_name" onclick="a_js_script_on_click_event" style="border:red solid 1px;">
