@@ -15,6 +15,8 @@ h4. Formtastic: Benefits
 * Formtastic supports localized labels, hints, legends and actions using the I18n API for more advanced usage. 
 ** Your forms can now be DRYer and more flexible than ever, and still fully localized.
 
+<a name="feature_set"></a>
+
 h4. Formtastic: Feature Set
 
 * It handles belongs_to associations (like Post belongs_to :author), rendering a select or set of radio inputs with choices from the parent model.
