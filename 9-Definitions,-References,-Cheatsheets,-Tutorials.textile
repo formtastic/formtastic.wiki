@@ -2,10 +2,10 @@ h2. Index
 
 <a href="#links">Reference Links</a>
 <a href="#meta">Metaprogramming </a>
-<a href="#dom">Domain Specific Language</a>
+<a href="#domain">Domain Specific Language</a>
+<a href="#dom">Document Object Model (DOM)</a>
+<a href="#tutorials">Cheatsheets</a>
 <a href="#cheatsheets">Cheatsheets</a>
-
-<a name="links"></a>
 
 h2. Reference Links
 
@@ -40,6 +40,23 @@ The Document Object Model (DOM) is a cross-platform and language-independent con
 
 ??"Wikipedia: The Document Object Model":http://en.wikipedia.org/wiki/Document_Object_Model??
 
-<a name="cheatsheets"></a> <h2> Formtastic Cheatsheets</h2>
+<a name="tutorials"></a>
+
+h2. Tutorials
+
+h4. Railscasts
+
+Ryan Bates featured Formtastic in "episode 184":http://railscasts.com/episodes/184-formtastic-part-1, providing a perfect introduction to not only the code, but the concepts behind the code, and why Formtastic is the way it is.
+
+"Episode 185":http://railscasts.com/episodes/185-formtastic-part-2 digs a bit deeper with more advanced functionality of Formtastic including handling many-to-many associations, required fields, hints, inline errors and styling.
+
+h4. Misc
+
+Michael Guterl wrote about "extending formtastic with a sprinkle of jQuery":http://diminishing.org/?p=116 it briefly shows how to construct additional input elements using :as.
+
+Jésus Lopes wrote a "blog post in pt-BR": http://jlopes.zigotto.com.br/rails/formularios-com-formtastic
+
+<a name="cheatsheets"></a>
+<h2> Formtastic Cheatsheets</h2>
 
 Pending ...
