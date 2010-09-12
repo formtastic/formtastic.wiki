@@ -17,3 +17,5 @@ Some relevant and useful additions:
 
 *Formtastic jRails Autocomplete* - An input plugin for Formtastic to render autocomplete fields automagically using jQuery:
 "http://github.com/michelefranzin/formtastic_jrails_autocomplete":http://github.com/michelefranzin/formtastic_jrails_autocomplete
+
+*E9s* - i18n additions: "http://github.com/archan937/e9s":http://github.com/archan937/e9s
