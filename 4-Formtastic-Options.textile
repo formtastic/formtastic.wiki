@@ -51,7 +51,7 @@ The above code blocks using either :name or :title will render the legend tag as
 <fieldset>
 </pre>
 
-h4. fieldset HTML attributes
+h4. HTML fieldset and legend attributes
 
 All other valid *inputs options* are used to set fieldset HTML attributes. A list of the standard and event attributes for the HTML fieldset tag "can be found here":http://www.w3schools.com/tags/tag_fieldset.asp . 
 
