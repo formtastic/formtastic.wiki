@@ -3,31 +3,37 @@ h2. Formtastic Options: Cheat Sheet
 
 <h4> @semantic_form_for@ (Rails Options) </h4> 
 
-* :url
-* :html
+* @:url@
+* @:html@
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
+<br>
 
 h4. @inputs@
 
 * _Formtastic Fieldset's Legend Title String_
-** :name or :title
+** @:name@ or @:title@
 
 * _HTML fieldset attributes_
-** Standard Attributes - :class, : dir, : id, : lang, : style, : title, : xml:lang
-** Event Attributes - : onclick, : ondblclick, : onmousedown, : onmousemove, : onmouseout, : onmouseover, : onmouseup,: onkeydown, : onkeypress, : onkeyup
+** Standard Attributes - @:class@, @: dir@, @ ,:id@,  @:lang, @:style@, @:title@, @:xml:lang@
+** Event Attributes - @:onclick@, @:ondblclick@, @:onmousedown@, @:onmousemove@, @:onmouseout@, @:onmouseover@, @:onmouseup@, @:onkeydown@, @:onkeypress@, @:onkeyup@
 
 * _HTML legend attributes_
-** Standard Attributes - same as fieldset plus : accesskey
+** Standard Attributes - same as fieldset plus @:accesskey@
 ** Event Attributes - : same as fieldset
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
+<br>
 
 h4. @input@
-* :as - override the input type (eg force a :string to render as a :password field)
-* :hint - provide some text to hint or help the user provide the correct information for a field
-* :input_html - provide options that will be passed down to the generated input
-* :label - use something other than the method name as the label text, when false no label is printed
-* :required - specify if the column is required (true) or not (false)
-* :wrapper_html - provide options that will be passed down to the li wrapper
+* @:as@ - override the input type (eg force a :string to render as a @:password@ field)
+* @:hint@ - provide some text to hint or help the user provide the correct information for a field
+* @:input_html@ - provide options that will be passed down to the generated input
+* @:label@ - use something other than the method name as the label text, when false no label is printed
+* @:label_method@ allows you to customize the text label inside each option tag two ways:
+** by naming the correct method to call on each object in the collection as a symbol (:name, :login, etc)
+** by passing a Proc that will be called on each object in the collection, allowing you to use helpers or multiple model attributes together
+* @:required@ - specify if the column is required (true) or not (false)
+* @:wrapper_html@ - provide options that will be passed down to the li wrapper
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
+<br>
 
 h4. @buttons@
