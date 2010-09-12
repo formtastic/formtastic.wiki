@@ -1,0 +1,171 @@
+h2. Formtastic's Form Options
+
+<br>
+Formtastic does not change any of the standard Rails form inputs, so you can still use them as expected (even mix and match). For example:
+
+<pre>
+  <% semantic_form_for @book,
+  :url => select_books_by_author_path ,
+  :html => {:method => :get, :name => "authors"} do |form| %>
+    ...
+  <% end %>
+</pre>
+
+h2. inputs options
+
+Also known as: input_field_set
+
+h4. Legend Tag 
+
+Either the symbol *:name or  :title* can be used as an inputs option to set the text of the fieldset's legend tag.
+
+<pre>
+# With a block:
+<% semantic_form_for @book do |form| %>
+    <%= form.inputs :name => "Add a Book" %>
+    <%= form.buttons %>
+<% end %>
+
+  # With a list (the options must come after the field list):
+  <% semantic_form_for @book do |form| %>
+    <%= form.inputs :title, :description, :isbn_number, :published, :title => "Add a Book" %>
+  <% end %>
+
+  # ...or the equivalent:
+  <% semantic_form_for @book do |form| %>
+    <%= form.inputs "Add a Book", :title, :description :isbn_number, :published %>
+  <% end %>
+</pre>
+
+The above code blocks using either :name or :title will render the legend tag as follows:
+
+<pre>
+<fieldset>
+    <legend>
+         <span>Add a Book</span>
+    </legend>
+    ...
+<fieldset>
+</pre>
+
+h4. fieldset HTML attributes
+
+All other valid *inputs options* are used to set fieldset HTML attributes. A list of the standard and event attributes for the HTML fieldset tag "can be found here":http://www.w3schools.com/tags/tag_fieldset.asp . 
+
+For example, this *inputs* and legend and fieldset options:
+
+<pre>
+<%= form.inputs :id => 'an_id_name', :class => 'a_class_came',
+:onclick => 'a_js_script_on_click_event',
+:title => "Add a Book", :style => "border:red solid 1px;" %>
+</pre>
+
+renders both the the fieldset HTML tag with its tag attributes and the HTML Legend tag :
+
+<pre>
+<fieldset class="a_class_name" id="an_Id_name" onclick="a_js_script_on_click_event" style="border:red solid 1px;">
+    <legend><span>Add a Book</span></legend>
+    ...
+</fieldset>
+</pre>
+
+h2. input options:
+<br>
+
+h4. List of All input Options
+
+* :as - override the input type (eg force a :string to render as a :password field)
+* :label - use something other than the method name as the label text, when false no label is printed
+* :required - specify if the column is required (true) or not (false)
+* :hint - provide some text to hint or help the user provide the correct information for a field
+* :input_html - provide options that will be passed down to the generated input
+* :wrapper_html - provide options that will be passed down to the li wrapper
+
+h4. Bare Bones Example - one input field and no options
+
+In this example, only one model attribute (the book title) is going to be rendered into HTML by the form.input method call with no input options.
+
+<pre>
+<% semantic_form_for @book do |form| %>
+  <% form.inputs do -%>
+    <%= form.input :title %>
+  <% end %>
+<% end %></pre>
+
+Resultant HTML:
+
+<pre>
+<form action="/books" class="formtastic book" id="new_book" method="post">
+  <div style="margin:0;padding:0;display:inline">
+     <input name="authenticity_token" type="hidden" value="VrZh4QJpzCSB2D6UBMUJQC2hNsUb2aawPpN8MCKk9lM=" />
+  </div> 
+  <fieldset class="inputs">
+    <ol>
+      <li class="string required" id="book_title_input">
+        <label for="book_title">
+          Title<abbr title="required">*</abbr>
+       </label>
+       <input id="book_title" maxlength="255" name="book[title]" size="50" type="text" />
+     </li> 
+   </ol>
+  </fieldset> 
+</form> 
+</pre>
+
+h4. Same Example - But Add in All the Available input Options
+
+Now the same code block but with all the options included. 
+
+<pre>
+<% semantic_form_for @book do |form| %>
+  <% form.inputs do -%>
+    <%= form.input :title,
+        :as => 'text',
+        :hint => 'Hey - no more than 255 characters can be input!!!',
+        :label => "Book's Title:",
+        :required => false,
+        :input_html => {:style => 'color:white;background:blue;'},
+        :wrapper_html => {:style => 'border: red solid 2px;'}  %>
+  <% end %>
+<% end %>
+</pre>
+
+Some points to note:
+
+* In the case of the options :input_html  and :wrapper_html, the HTML attribute being used is "style" for both the HTML "input tag":http://www.w3schools.com/tags/tag_input.asp and the HTML "li tag":http://www.w3schools.com/tags/tag_li.asp tags.
+
+* For demonstration purposes only,  we've forced the book model attribute "title", which is a string type and should be rendered as the HTML , *input type="text"* to instead be rendered as a HTML *input type="textarea"* using the option *:as => 'text'*. Since the MySQL table field is limited to 255 characters an appropriate warning is given using the *:hints option* that only 255 characters will be stored.
+
+* The title field is no longer tagged with an asterisk as being required and as a result the generated HTML no longer contains @<abbr title="required">*</abbr>@
+
+* Finally, in-line CSS is generally not a good idea and the end user being able to save a blank record is definitely a bad idea - the example, however, is convenient, compact and demonstrates all the options.
+
+The resultant form HTML is now:
+
+<pre>
+<form action="/books" class="formtastic book" id="new_book" method="post">
+  <div style="margin:0;padding:0;display:inline">
+    <input name="authenticity_token" type="hidden" value="VrZh4QJpzCSB2D6UBMUJQC2hNsUb2aawPpN8MCKk9lM=" />
+  </div> 
+  <fieldset class="inputs">
+    <ol>
+      <li class="text optional" id="book_title_input" style="border: red solid 2px;">
+        <label for="book_title">
+          Book's Title:
+        </label>
+        <textarea cols="40" id="book_title" name="book[title]" rows="20" style="color:white;background:blue;">
+        </textarea> 
+        <p class="inline-hints">
+           Hey - no more than 255 characters can be input!!!
+        </p>
+      </li> 
+    </ol>
+ </fieldset> 
+</form> 
+</pre>
+
+h2. buttons  options
+
+also known as: button_field_set
+
+See *inputs options* for html attributes and special options
