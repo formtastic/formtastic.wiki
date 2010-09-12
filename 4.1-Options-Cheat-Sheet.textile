@@ -19,6 +19,11 @@ h4. @inputs@
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
 <br>
 
+h4. @label@
+<br>
+* pending ...
+<br>
+
 h4. @input@
 * @:as@ - override the input type (eg force a :string to render as a @:password@ field)
 * @:collection@ - customizes the options available in the select by passing in a collection (an Array or Hash) 
