@@ -1,20 +1,28 @@
 h2. Formtastic Options: Cheat Sheet 
 <br>
 
-<h4> @semantic_form_for@ (Rails Options) </h4> 
+h4. semantic_form_for (Rails Options)
 
 * @:url@
+
 * @:html@
-* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#rails_options">Example</a>
+
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#semantic_form_for ">Example</a>
 <br>
 
-<h4> @semantic_form_remote_for@ or @semantic_remote_form_for@ </h4> 
+h4. semantic_form_remote_for or semantic_remote_form_for
 
-* pending ...
+* @:url@
+
+* @:html@
+
+* @:update@
+
+* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#semantic_form_remote_for">Example</a>
 <br>
 
 
-h4. @inputs@ or @input_field_set@
+h4. inputs or input_field_set
 
 * _Formtastic Fieldset's Legend Title String_
 ** @:name@ or @:title@
@@ -22,26 +30,35 @@ h4. @inputs@ or @input_field_set@
 * _HTML fieldset attributes_
 ** Standard Attributes - @:class@, @: dir@, @ ,:id@,  @:lang, @:style@, @:title@, @:xml:lang@
 ** Event Attributes - @:onclick@, @:ondblclick@, @:onmousedown@, @:onmousemove@, @:onmouseout@, @:onmouseover@, @:onmouseup@, @:onkeydown@, @:onkeypress@, @:onkeyup@
+
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#inputs_options">Example</a>
 <br>
 
-h4. @input@
+h4. input
+
 * @:as@ - override the input type (eg force a :string to render as a @:password@ field)
+
 * @:collection@ - customizes the options available in the select by passing in a collection (an Array or Hash) 
+
 * @:hint@ - provide some text to hint or help the user provide the correct information for a field
+
 * @:input_html@ - provide options that will be passed down to the generated input
+
 * @:label@ - use something other than the method name as the label text, when false no label is printed
+
 * @:label_method@ allows you to customize the text label inside each option tag two ways:
 ** by naming the correct method to call on each object in the collection as a symbol (:name, :login, etc)
 ** by passing a Proc that will be called on each object in the collection, allowing you to use helpers or multiple model attributes together
+
 * @:required@ - specify if the column is required (true) or not (false)
+
 * @:value_method@ - provides the same customization of the value attribute of each option tag
+
 * @:wrapper_html@ - provide options that will be passed down to the li wrapper
+
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
 <br>
 
-h4. @buttons@ or @button_field_set@
+h4. buttons or button_field_set
 
 See inputs options for html attributes and special options
-
-* <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#buttons">Example</a>
