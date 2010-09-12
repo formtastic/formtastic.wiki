@@ -33,3 +33,10 @@ Maybe we're missing something cool in ActiveRecord. Maybe you have an insane. Pl
 h3. What to do instead
 
 There's two options.  Either use an @after_initialize@ block in your model, or set-up the default values just after you instantiate your object in the controller.  Full examples of both coming soon. 
+
+Remember you can always do things the old fashioned way:
+<pre>
+%li
+  %label{:for => "banner_entity_type"} Associated with
+  = f.select :entity_type, options_for_select(["Page", "Organization", "Promotion"], @banner.entity_type)
+</pre>
