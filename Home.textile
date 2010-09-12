@@ -1,5 +1,4 @@
 Welcome to the Formtastic wiki!
 
-* [[In The Wild]]
-* [[Wishlist]] (coming soon)
-* [[Tutorial]] (coming soon)
+* [[In The Wild]] — if you're using Formtastic, let us know!
+* [[Wishlist]]
