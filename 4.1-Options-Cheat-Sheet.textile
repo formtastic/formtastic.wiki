@@ -58,6 +58,8 @@ h4. input
 
 * @:wrapper_html@ - provide options that will be passed down to the li wrapper
 
+* @:checked_value@ and @:unchecked_value@ - change the checked and unchecked values for boolean fields
+
 * <a href="http://wiki.github.com/justinfrench/formtastic/4-formtastic-options#input_options">Example</a>
 <br>
 
