@@ -20,7 +20,7 @@ h4. @inputs@
 <br>
 
 h4. @label@
-<br>
+
 * pending ...
 <br>
 
