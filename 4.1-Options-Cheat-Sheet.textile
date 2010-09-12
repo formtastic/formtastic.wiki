@@ -38,4 +38,5 @@ h4. @input@
 
 h4. @buttons@
 <br>
+
 See inputs options for html attributes and special options
