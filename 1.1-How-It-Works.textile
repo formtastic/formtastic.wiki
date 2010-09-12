@@ -56,7 +56,7 @@ In addition to rendering HTML form inputs for the books' table columns, Formtast
 <option value="3">O'Reilly</option></select>
 </pre>
 
-The select's values and labels (e.g. 1 and "The Pragmatic Bookshelf") are populated using data from the publishers table - the value is from the publishers' table primary key @id@ and the labels are from its @name@ column.
+The select's values and labels (e.g. 1 and "The Pragmatic Bookshelf") are populated using data from the publishers table - the value is from the publishers table's primary key @id@ and the labels are from its @name@ column.
  
 This select is created based on the Book model's @belongs_to@ association with the Publisher model - i.e. the Book model   @belongs_to => :publisher@. The Publisher model is associated with the Book model by the association @has_many => :books@. In plain English; a book has one publisher (per our example at least) and a publisher publishes many books.
 
