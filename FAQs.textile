@@ -61,7 +61,7 @@ In the event you get an "Undefined Method semantic_form_for" error, there's usua
 1. You haven't specified the gem in your environment.rb (@config.gem 'formtastic', :source => 'http://gemcutter.org'@)
 2. You haven't restarted your server after adding the gem to your environment (or after installing as a plugin)
 3. You've specified the order your plugins should load in environment.rb with @config.plugins@, but haven't included Formtastic in the list
-4. You're not running the latest formtastic. Try upgrading to the latest and seeing if that fixes it.
+4. Your version of Formtastic may be incompatible with your version of Rails. Try upgrading to the latest Formtastic and restarting your server to see if that fixes it.
 
 h2. What's up with the justinfrench-formtastic gem?
 
