@@ -1,6 +1,6 @@
 h2. Welcome
 
-Formtastic is a Ruby on Rails form builder plugin with a sweet DSL to pump out semantically rich and accessible markup.  It's deliciously close to 1.0!
+Formtastic is a Ruby on Rails form builder plugin with a sweet DSL to pump out semantically rich and accessible markup.  It's delicious!
 
 h2. The README is awesome
 
