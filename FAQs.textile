@@ -67,7 +67,7 @@ h2. What's up with the justinfrench-formtastic gem?
 
 That's from back when GitHub was building gems. Ignore it, you want the plain old formtastic gem.
 
-h2. Why aren't my Date and Time inputs aren't working with Mongoid?
+h2. Why aren't my Date and Time inputs working with Mongoid?
 
 Mongoid doesn't handle multiparameter attributes like dates yet. But there is an easy fix. All you have to do is include the little code snippet in "this gist":http://gist.github.com/315227 in your ApplicationController and everything will work. See "this thread for more information":http://groups.google.com/group/mongoid/browse_thread/thread/f83cbdd641581912.
 
