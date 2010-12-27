@@ -1,4 +1,4 @@
-_In the Formtastic 0.9.8 gem (to be released soon), there will be a deprecation warning about :selected/:default/:checked values, this wiki page is being created in advance so we have somewhere to link to and point people to upon release._
+_In the Formtastic 0.9.8 gem, there is a deprecation warning about :selected/:default/:checked values, this wiki page is being created in advance so we have somewhere to link to and point people to upon release._
 
 h3. Where we started
 
