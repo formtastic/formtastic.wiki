@@ -9,7 +9,7 @@ Some relevant and useful additions:
 *In-place editor* for Formtastic:
 "http://github.com/rubymood/jintastic":http://github.com/rubymood/jintastic
 
-*ValidationReflection* - for auto detecting :required options in inputs fields by checking the validations on the model
+*ValidationReflection* - for auto detecting :required options in inputs fields by checking the validations on the model (only required with Rails 2)
 "http://github.com/redinger/validation_reflection":http://github.com/redinger/validation_reflection
 
 *Client-side validations* that is compatible with Rails 3, Formtastic & SimpleForm:
