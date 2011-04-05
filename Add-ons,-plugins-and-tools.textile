@@ -12,8 +12,8 @@ Some relevant and useful additions:
 *ValidationReflection* - for auto detecting :required options in inputs fields by checking the validations on the model
 "http://github.com/redinger/validation_reflection":http://github.com/redinger/validation_reflection
 
-*Client-side validations* that is compatible with Formtastic markup:
-"http://github.com/grimen/validatious-on-rails":http://github.com/grimen/validatious-on-rails
+*Client-side validations* that is compatible with Rails 3, Formtastic & SimpleForm:
+https://github.com/bcardarella/client_side_validations/
 
 *Formtastic jRails Autocomplete* - An input plugin for Formtastic to render autocomplete fields automagically using jQuery:
 "http://github.com/michelefranzin/formtastic_jrails_autocomplete":http://github.com/michelefranzin/formtastic_jrails_autocomplete
