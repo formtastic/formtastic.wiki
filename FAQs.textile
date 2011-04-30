@@ -69,5 +69,16 @@ That's from back when GitHub was building gems. Ignore it, you want the plain ol
 
 h2. Why aren't my Date and Time inputs working with Mongoid?
 
-Mongoid doesn't handle multiparameter attributes like dates yet. But there is an easy fix. All you have to do is include the little code snippet in "this gist":http://gist.github.com/315227 in your ApplicationController and everything will work. See "this thread for more information":http://groups.google.com/group/mongoid/browse_thread/thread/f83cbdd641581912.
+Mondoid 2.0 supports multiparameter attributes like dates, but the support has to be enabled on a per-model basis. Example:
+
+
+<pre><code>
+class YourModel
+   include Mongoid::Document
+   include Mongoid::MultiParameterAttributes
+   ..
+end
+</code></pre>
+
+Older versions of Mongoid doesn't handle multiparameter attributes. But there is an easy fix. All you have to do is include the little code snippet in "this gist":http://gist.github.com/315227 in your ApplicationController and everything will work. See "this thread for more information":http://groups.google.com/group/mongoid/browse_thread/thread/f83cbdd641581912.
 
