@@ -14,6 +14,10 @@ h2. Frequently Asked Questions
 
 Yes, there are some, and yes, I'm trying to answer them in the [[FAQs]].
 
+h2. Translations
+
+* You can view the different translation files for fomtastic at the [[Translations]] page.
+
 h2. Deprecations
 
 * [[Deprecation of :selected option]]
