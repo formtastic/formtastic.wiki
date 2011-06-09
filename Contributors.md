@@ -6,7 +6,6 @@
 * Aditya Sanghi
 * Jeff Smick
 * Jakub Okoński
-* josevalim
 * Larry Sprock
 * Thomas Walpole
 * Adam Meehan
@@ -16,7 +15,7 @@
 * Pat Allan
 * Andy Pearson
 * Xavier Shay
-* guillaume belleguic
+* Guillaume Belleguic
 * Konstantin Shabanov
 * Mattias Pfeiffer
 * Edgars Beigarts
@@ -24,7 +23,7 @@
 * Tom White
 * Wong Liang Zan
 * Robert Pankowecki
-* smix
+* Smix
 * Robin Stocker
 * Jeroen van Dijk
 * Gareth Townsend
