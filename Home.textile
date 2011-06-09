@@ -2,30 +2,24 @@ h2. Welcome
 
 Formtastic is a Ruby on Rails form builder plugin with a sweet DSL to pump out semantically rich and accessible markup.  It's delicious!
 
-h2. The README is awesome
+h2. Getting started
 
-First place to look for info is the "Formtastic README":http://github.com/justinfrench/formtastic/tree and in this wiki, where I'm working on things like "FAQs":http://wiki.github.com/justinfrench/formtastic/faqs.
+* Start with the "README":http://github.com/justinfrench/formtastic
+* Check out the RDoc/Yard documentation on "rdoc.info":http://rdoc.info/github/justinfrench/formtastic
 
-h2. There's now a Google Group
+h2. Getting help
 
-If you have questions about using Formtastic, or would like to suggest new features, please join the "Formtastic Google Group":http://groups.google.com.au/group/formtastic
+* There's a "Google Group":http://groups.google.com.au/group/formtastic
+* There's a "Stack Overflow":http://stackoverflow.com/questions/tagged/formtastic
+* There's the "issue tracker":http://github.com/justinfrench/formtastic/issues
+* There's the [[FAQs]]
 
-h2. Frequently Asked Questions
+h2. More Wiki Goodness
 
-Yes, there are some, and yes, I'm trying to answer them in the [[FAQs]].
-
-h2. Translations
-
-You can view the different translation files for fomtastic at the [[Translations]] page.
-
-h2. Deprecations
-
-* [[Deprecation of :selected option]]
+* There's [[Translations]]
+* There's some notes on [[Deprecation of :selected option]]
 
 h2. Donate your time (or your money)
 
-If I had a dollar for every user following this project on GitHub… :)
+I love working on this plugin, but it'll be far more awesome with your help.  If you're using Formtastic on a commercial project and it's saved you some time — or if you're just flush with cash — you can "donate money through pledgie":http://pledgie.org/campaigns/2178, but *your time is just as important*.
 
-I love working on this plugin, but it'll be far more awesome with your help.  If you're using Formtastic on a commercial project and it's saved you some time —or if you're just flush with cash — you can "donate money through pledgie":http://pledgie.org/campaigns/2178, but *your time is just as important*, which is lucky, because no one ever donates money to opensource projects anyway!
-
-Rigorous testing and feedback from real projects is always appreciated, the wiki could use some tutorials or "getting started" guides, the documentation is good but could always be better, and you could always fork the project and start work on some new features.
