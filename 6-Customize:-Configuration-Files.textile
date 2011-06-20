@@ -7,8 +7,8 @@ _This section reviews configuration files._ Configuration files, in combination 
 
 There are four files that can be used to configure Formtastic forms: a "YAML":http://ruby-doc.org/core/classes/YAML.html file, two CSS files and one Formtastic config file. By file name and location they are: 
 
-* "config/initializers/formtastic.rb":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic.rb
-* "public/stylesheets/formtastic.css":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic.css
+* "config/initializers/formtastic.rb":https://github.com/justinfrench/formtastic/blob/master/lib/generators/templates/formtastic.rb
+* "public/stylesheets/formtastic.css":https://github.com/justinfrench/formtastic/blob/master/app/assets/stylesheets/formtastic.css
 * "public/stylesheets/formtastic_changes.css":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic_changes.css
 * "config/locales/en.yml":http://wiki.github.com/justinfrench/formtastic/72-example-enyml or fr.yml or de.yml etc.
 
