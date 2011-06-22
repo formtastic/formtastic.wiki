@@ -20,6 +20,12 @@ $ ./script/generate form Post
  Copied to clipboard - just paste it!
 </pre>
 
+In rails 3:
+
+<pre>
+rails g formtastic:form Post
+</pre>
+
 *Alt. 2: Generate partial:*
 
 <pre>
