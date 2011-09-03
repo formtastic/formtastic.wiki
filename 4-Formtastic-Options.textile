@@ -68,7 +68,7 @@ h4. HTML fieldset and legend attributes
 All other valid *inputs options* are used to set HTML  fieldset tag and legend tag attributes.
 
 * "HTML fieldset tag attributes":http://www.w3schools.com/tags/tag_fieldset.asp
-* "HTML legend tag arrtibutes":http://www.w3schools.com/tags/tag_legend.asp . 
+* "HTML legend tag attributes":http://www.w3schools.com/tags/tag_legend.asp
 
 For example, this *inputs* and legend and fieldset options:
 
