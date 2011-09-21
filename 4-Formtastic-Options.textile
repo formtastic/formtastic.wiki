@@ -6,7 +6,7 @@ h2. Formtastic's Form Options
 Formtastic does not change any of the standard Rails form inputs, so you can still use them as expected (even mix and match). For example:
 
 <pre>
-  <% semantic_form_for @book,
+  <%= semantic_form_for @book,
   :url => select_books_by_author_path ,
   :html => {:method => :get, :name => "authors"} do |form| %>
     ...
@@ -16,7 +16,7 @@ Formtastic does not change any of the standard Rails form inputs, so you can sti
 or as a somewhat nonsensical Ajax form with Rails label and text_field methods mixed in with Formtastic's inputs method:
 
 <pre>
-<% semantic_form_remote_for @book, :update => "user_msg" do |form| %>
+<%= semantic_form_remote_for @book, :update => "user_msg" do |form| %>
     <%= label(:book, :title) %>
     <%= form.text_field(:title) %>
     <%= form.inputs :description, :publisher, :still_in_print, :published,
@@ -36,18 +36,18 @@ Either the symbol *:name or  :title* can be used as an inputs option to set the 
 
 <pre>
 # With a block:
-<% semantic_form_for @book do |form| %>
+<%= semantic_form_for @book do |form| %>
     <%= form.inputs :name => "Add a Book" %>
     <%= form.buttons %>
 <% end %>
 
   # With a list (the options must come after the field list):
-  <% semantic_form_for @book do |form| %>
+  <%= semantic_form_for @book do |form| %>
     <%= form.inputs :title, :description, :isbn_number, :published, :title => "Add a Book" %>
   <% end %>
 
   # ...or the equivalent:
-  <% semantic_form_for @book do |form| %>
+  <%= semantic_form_for @book do |form| %>
     <%= form.inputs "Add a Book", :title, :description :isbn_number, :published %>
   <% end %>
 </pre>
@@ -111,7 +111,7 @@ h4. Bare Bones Example - two input fields and no options
 In this example, only two model attributes (the book title and a free form rating string) are going to be rendered into HTML by the form.input method call with no input options.
 
 <pre>
-<% semantic_form_for @book do |form| %>
+<%= semantic_form_for @book do |form| %>
     <%= form.inputs :title, :rating %>
     <%= form.buttons %>
 <% end %>
@@ -153,8 +153,8 @@ h4. Same Example But With All Available input Options Applied
 Now the same code block but with all the options included. The @rating@ input has been changed from an HTML text type input to a select input by applying the Formtastic input @:collection@ option. 
 
 <pre>
-<% semantic_form_for @book do |form| %>
-  <% form.inputs do -%>
+<%= semantic_form_for @book do |form| %>
+  <%= form.inputs do -%>
     <%= form.input :title,
         :as => 'text',
         :hint => 'Hey - no more than 255 characters can be input!!!',
@@ -230,7 +230,7 @@ h2. buttons  options - alias: button_field_set
 The value of the button label text can be overridden as follows:
 
 <pre>
-<% form.buttons do %>
+<%= form.buttons do %>
       <%= form.commit_button "Go" } %>
     <% end %>
 </pre>
@@ -238,7 +238,7 @@ The value of the button label text can be overridden as follows:
 or
 
 <pre>
-<% form.buttons do %>
+<%= form.buttons do %>
       <%= form.commit_button :label => "Go" } %>
     <% end %>
 </pre>
@@ -250,7 +250,7 @@ which produces this HTML:
 You can also pass html attributes to the button input, with or without the button text:
 
 <pre>
-<% form.buttons do %>
+<%= form.buttons do %>
       <%= form.commit_button :button_html => { :class => "primary" } %>
     <% end %>
 </pre>
