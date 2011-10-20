@@ -26,7 +26,7 @@ If your team lacks CSS-fu, it suggested that you put formtastic.css in place as 
 Design decisions in the supplied stylesheets:
 
 * The use of order lists (@<ol><li></li></ol>@ as containers for labels, inputs, hint text, inline error messages etc. A design choice that favours ordered lists makes intuitive sense in that a form is a _listing_ of data input fields. 
-* The html tags @<fieldset></fieldset@ and @<li></li>@ have the css float "clearfix":http://wiki.github.com/justinfrench/formtastic/9-definitions-references-cheatsheets-tutorials#clearfix set of declarations applied to them - clearfix will be discussed later.  
+* The html tags @<fieldset></fieldset>@ and @<li></li>@ have the css float "clearfix":http://wiki.github.com/justinfrench/formtastic/9-definitions-references-cheatsheets-tutorials#clearfix set of declarations applied to them - clearfix will be discussed later.  
 * Within @<li></li>@ list items, labels are styled using @display:block;@ and @float:left;@ 
 * Inputs or selects are also included in the @<li></li>@  container with the floated labels and thus the need for the use of clearfix.  
 * Labels are given 25% of the width of the @<li></li>@ container and inputs 74%
