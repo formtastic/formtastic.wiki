@@ -21,3 +21,6 @@ Some relevant and useful additions:
 *E9s* - i18n additions: "http://github.com/archan937/e9s":http://github.com/archan937/e9s
 
 *Formtastic Without ActiveRecord* – A guide to using Formtastic on forms that don't have an ActiveRecord/ActiveModel model: "http://dondoh.tumblr.com/post/4142258573/formtastic-without-activerecord":http://dondoh.tumblr.com/post/4142258573/formtastic-without-activerecord
+
+*Formtastic With Twitter Bootstrap* - A gem that generates Twitter Bootstrap-friendly HTML using Formtastic.
+"https://github.com/mjbellantoni/formtastic-bootstrap":https://github.com/mjbellantoni/formtastic-bootstrap
