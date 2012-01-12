@@ -82,3 +82,11 @@ end
 
 Older versions of Mongoid doesn't handle multiparameter attributes. But there is an easy fix. All you have to do is include the little code snippet in "this gist":http://gist.github.com/315227 in your ApplicationController and everything will work. See "this thread for more information":http://groups.google.com/group/mongoid/browse_thread/thread/f83cbdd641581912.
 
+h2. Why isn't my join-table working with nested attributes?
+
+Formtastic automatically tries to use an @id@ tag with nested forms. So if you created your join tables using @:without => :id@ and have other attributes on this join table you'd like access to then you'll need to add an id to the join table. You'll likely get an error saying something like @undefined method to_sym nil:NilClass@ when trying to @update_attributes@. So you need to create a migration that does:
+
+<pre><code>def up
+    add_column :join_table, :id, :primary_key
+end
+</code></pre>
