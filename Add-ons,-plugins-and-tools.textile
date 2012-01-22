@@ -13,7 +13,7 @@ Some relevant and useful additions:
 "http://github.com/redinger/validation_reflection":http://github.com/redinger/validation_reflection
 
 *ClientSideValidations-Formtastic* the Formtastic plugin for "ClientSideValidations":https://github.com/bcardarella/client_side_validations:
-"https://github.com/dockyard/client_side_validations-formtastic/":https://github.com/dockyard/client_side_validations-formtastic
+"https://github.com/dockyard/client_side_validations-formtastic":https://github.com/dockyard/client_side_validations-formtastic
 
 *Formtastic jRails Autocomplete* - An input plugin for Formtastic to render autocomplete fields automagically using jQuery:
 "http://github.com/michelefranzin/formtastic_jrails_autocomplete":http://github.com/michelefranzin/formtastic_jrails_autocomplete
