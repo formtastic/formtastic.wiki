@@ -1,6 +1,6 @@
 I've run into this a lot: I need a fixed checklist of options for the user to choose, but I also need an "other" text box. In some cases, it's overkill to normalize the data and create all the necessary relationships and fields -- specifically when you'll never need to fetch the data across parent records.
 
-Instead, it's easy to serialize the values into a single field in the parent model. I've created some custom inputs to make it easy:
+I've created some custom inputs to make it easy to serialize the values into a single field:
 
 https://gist.github.com/1869526
 
