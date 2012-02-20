@@ -30,5 +30,5 @@ Gives:
 Caveats:
 
 1. Haven't tested this extensively yet.
-2. You'll still need to define a top-level method to access each sub-attribute ('attention' in the above case).
+2. You'll still need to define a top-level method to access each sub-attribute.
 3. Currently works for only one nested level.
