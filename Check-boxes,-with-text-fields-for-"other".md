@@ -20,7 +20,7 @@ This splits the value into a hash with :checks and :other and lets you access bo
 
     <%= f.input 'attention', :as => :check_boxes_with_other, :collection => my_predefined_values %>
     <%= f.input 'attention', :as => :string_as_other %>
-    <%= f.input 'attention', :attr => 'duration', :as => :string_as_other %>
+    <%= f.input 'attention', :as => :string_as_other, :attr => 'duration' %>
 
 Gives:
 
