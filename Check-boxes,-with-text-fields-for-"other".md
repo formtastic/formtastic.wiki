@@ -16,7 +16,7 @@ If I have a Patient model with a symptoms attribute, I can access each symptom.
       store :symptoms, accessors: [ 'attention', 'anxiety', 'depressive' ]
     end
 
-This splits the value into a hash with :checks and :other and lets you access both from a single field. You can define as many "other" fields as you want by passing in the :attr:
+Then I use CheckBoxesWithOther and StringAsOther to split the serialized hash into :checks and :other. I can define as many "other" fields as I want by passing in the :attr:
 
     <%= f.input 'attention', :as => :check_boxes_with_other, :collection => my_predefined_values %>
     <%= f.input 'attention', :as => :string_as_other %>
