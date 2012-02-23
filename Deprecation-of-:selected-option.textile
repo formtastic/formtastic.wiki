@@ -28,7 +28,7 @@ Right now, we don't have a solution, just a problem.  There's a pretty sucky @:s
 
 So, we're deprecating the @:selected@ and @:checked@ options in 0.9.8. They'll be removed from the 1.0 release, unless we come up with a decent solution between now and then.
 
-Maybe we're missing something cool in ActiveRecord. Maybe you have an insane. Please join the Formtastic Google group and get involved.
+Maybe we're missing something cool in ActiveRecord. Maybe you have an insane solution. Please join the Formtastic Google group and get involved.
 
 h3. What to do instead
 
