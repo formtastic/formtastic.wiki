@@ -25,4 +25,5 @@ Some relevant and useful additions:
 *Formtastic With Twitter Bootstrap* - A gem that generates Twitter Bootstrap-friendly HTML using Formtastic.
 "https://github.com/mjbellantoni/formtastic-bootstrap":https://github.com/mjbellantoni/formtastic-bootstrap
 
-*Pwdcalc* - A gem to create password field/-strength meter combinations: "https://github.com/trimentor/pwdcalc"
+*Pwdcalc* - A gem to create password field/-strength meter combinations:
+"https://github.com/trimentor/pwdcalc":https://github.com/trimentor/pwdcalc
