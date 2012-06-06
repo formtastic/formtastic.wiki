@@ -10,7 +10,6 @@ h2. Getting started
 
 h2. Getting Help
 
-* There's a "Google Group":http://groups.google.com.au/group/formtastic
 * There's a "Stack Overflow":http://stackoverflow.com/questions/tagged/formtastic
 * There's the "issue tracker":http://github.com/justinfrench/formtastic/issues
 * There's the [[FAQs]]
