@@ -29,4 +29,4 @@ Some relevant and useful additions:
 "https://github.com/trimentor/pwdcalc":https://github.com/trimentor/pwdcalc
 
 *formtastic_image* - An input plugin for formtastic to render file fields with an image preview for paperclip attachments:
-<https://github.com/elandesign/formtastic_image>
+"https://github.com/elandesign/formtastic_image":https://github.com/elandesign/formtastic_image
