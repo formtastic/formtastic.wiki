@@ -32,9 +32,30 @@ Maybe we're missing something cool in ActiveRecord. Maybe you have an insane sol
 
 h3. What to do instead
 
-There's two options.  Either use an @after_initialize@ block in your model, or set-up the default values just after you instantiate your object in the controller.  Full examples of both coming soon. 
+There's two options.  Either use an @after_initialize@ block in your model, or set-up the default values just after you instantiate your object in the controller. Examples:
 
-Remember you can always do things the old fashioned way:
+<pre>
+class PostsController < ApplicationController
+  def new
+    @post = Post.new
+    @post.title = "Untitled" # set a default title
+  end
+end
+</pre>
+
+<pre>
+class Post < ActiveRecord::Base
+  after_inititalize :set_default_title
+  #...
+  protected
+  def set_default_title
+    self.title = "Untitled" if self.title.blank?
+  end
+end
+</pre>
+
+And you can still mix ERB and regular Rails helpers in with Formtastic helpers:
+
 <pre>
 %li
   %label{:for => "banner_entity_type"} Associated with
