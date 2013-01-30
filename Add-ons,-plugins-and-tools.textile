@@ -30,3 +30,6 @@ Some relevant and useful additions:
 
 *formtastic_image* - An input plugin for formtastic to render file fields with an image preview for paperclip attachments:
 "https://github.com/elandesign/formtastic_image":https://github.com/elandesign/formtastic_image
+
+*canvas to image* - An input plugin to use a canvas for drawings (mostly autographs). the drawing will be submitted to the server
+"https://gist.github.com/4678219"
