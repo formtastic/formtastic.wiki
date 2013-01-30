@@ -32,4 +32,4 @@ Some relevant and useful additions:
 "https://github.com/elandesign/formtastic_image":https://github.com/elandesign/formtastic_image
 
 *canvas to image* - An input plugin to use a canvas for drawings (mostly autographs). the drawing will be submitted to the server
-"https://gist.github.com/4678219"
+"Link to Gist":https://gist.github.com/4678219
