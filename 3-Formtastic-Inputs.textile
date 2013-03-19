@@ -10,7 +10,7 @@ The Formtastic input types are:
 
 * @:currency@ - a select menu of currencies. Default for column types: :string with name @"currency"@ - requires a *currency_select* plugin to be installed.
 
-* @:date@ - a date select. Default for column types: @:date@.
+* @:date_select@ - a date select. Default for column types: @:date@.
 
 * @:datetime@ - a date and time select. Default for column types: @:datetime@ and @:timestamp@.
 
