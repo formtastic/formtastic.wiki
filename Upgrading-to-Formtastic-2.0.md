@@ -7,7 +7,7 @@ If you discover anything you needed to do when upgrading, make a note here
 Change `buttons` to `actions` and `commit_button` to `action`. For example, consider the following code from Formtastic 1.2:
 
     <%= f.buttons do %>
-      <%= f.commit_button, 'Save Changes' %>
+      <%= f.commit_button 'Save Changes' %>
     <% end %>
 
 Now changes to:
