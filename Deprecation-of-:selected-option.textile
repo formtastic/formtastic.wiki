@@ -49,7 +49,7 @@ class Post < ActiveRecord::Base
   #...
   protected
   def set_default_title
-    self.title = "Untitled" if self.title.blank?
+    self.title ||= "Untitled"
   end
 end
 </pre>
