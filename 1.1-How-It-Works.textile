@@ -106,10 +106,10 @@ Formtastic's naming convention can be overridden. If someone prefers to have the
     <%= form.input :published%>
     <%= form.input :isbn_number%>
     <%= form.input :price%>
-    <%= form.input :authors, :label_method => author_name%>
+    <%= form.input :authors, :member_label => author_name%>
     <%= form.input :format_types%>
   <% end %>
 <% end %>
 </pre>
 
-Finally, just as there is the :label_method to override which table column data is used to populate the select's labels there is also a :value_method to override which  table column is used to populate the select's values. 
+Finally, just as there is the :member_label to override which table column data is used to populate the select's labels there is also a :member_value to override which table column is used to populate the select's values. 
