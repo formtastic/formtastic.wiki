@@ -45,7 +45,7 @@ end
 
 <pre>
 class Post < ActiveRecord::Base
-  after_inititalize :set_default_title
+  after_initialize :set_default_title
   #...
   protected
   def set_default_title
