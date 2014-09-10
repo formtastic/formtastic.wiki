@@ -15,3 +15,4 @@ Then, add the locale to your URL Query String:
 * [Spanish] (https://gist.github.com/1398075)
 * [Simplified Chinese] (https://gist.github.com/2985680)
 * [Russian] (https://gist.github.com/7114452)
+* [Portuguese] (https://gist.github.com/1290c83d38376e9610ff)
