@@ -52,9 +52,9 @@ h4. input
 ** by naming the correct method to call on each object in the collection as a symbol (:name, :login, etc)
 ** by passing a Proc that will be called on each object in the collection, allowing you to use helpers or multiple model attributes together
 
-* @:required@ - specify if the column is required (true) or not (false)
-
 * @:member_value@ - provides the same customization of the value attribute of each option tag
+
+* @:required@ - specify if the column is required (true) or not (false)
 
 * @:wrapper_html@ - provide options that will be passed down to the li wrapper
 
