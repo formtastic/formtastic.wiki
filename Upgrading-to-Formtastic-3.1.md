@@ -13,6 +13,15 @@ Formtastic::FormBuilder.input_class_finder = Formtastic::InputClassFinder
 
 This will be default in Formtastic 4.0. Assuming you haven't modified `input_class(as)`, `custom_input_class_name(as)`, `standard_input_class_name(as)` and their relevant counterparts for `action` everything should work as before.
 
+You can also consider re-generating the initializer and reviewing the diff
+
+```
+$ rails generate formtastic:install
+$ git diff
+$ # review what's changed
+$ git commit -am "update formtastic initializer"
+```
+
 # More information on namespaced input & action class finders
 
 Formtastic used to constantize class of inputs in `Formtastic::FormBuilder#input_class(as)` while getting the right name from `custom_input_class_name(as)` or `standard_input_class_name(as)`. It worked the same way for actions, but just calling different methods.
