@@ -1,6 +1,8 @@
-# Upgrading to Namespaced Input Finders
+# Introduction
 
-## TL;DR
+Upgrading from 3.0 to 3.1 should work fine with no changes, but you will see deprecation warnings which can be silenced by adding two new lines to `config/initializers/formtastic.rb` (or re-generating it). These new configurations are related to the new namespaced custom inputs (and actions) added in 3.1.
+
+# Upgrading your initializer to support namespaced custom inputs (and actions)
 
 Open your `config/initializers/formtastic.rb` and add there two lines:
 
@@ -9,9 +11,9 @@ Formtastic::FormBuilder.action_class_finder = Formtastic::ActionClassFinder
 Formtastic::FormBuilder.input_class_finder = Formtastic::InputClassFinder
 ```
 
-This will be default in 4.0. Now, unless you changed any of `input_class(as)`, `custom_input_class_name(as)`, `standard_input_class_name(as)` and their relevant counterparts for `action` everything should work as before.
+This will be default in Formtastic 4.0. Assuming you haven't modified `input_class(as)`, `custom_input_class_name(as)`, `standard_input_class_name(as)` and their relevant counterparts for `action` everything should work as before.
 
-## Changing how Formtastic looks up inputs/actions
+# More information on namespaced input & action class finders
 
 Formtastic used to constantize class of inputs in `Formtastic::FormBuilder#input_class(as)` while getting the right name from `custom_input_class_name(as)` or `standard_input_class_name(as)`. It worked the same way for actions, but just calling different methods.
 
