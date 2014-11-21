@@ -4,7 +4,7 @@ Upgrading from 3.0 to 3.1 should work fine with no changes, but you will see dep
 
 # Upgrading your initializer to support namespaced custom inputs (and actions)
 
-Open your `config/initializers/formtastic.rb` and add there two lines:
+Open your `config/initializers/formtastic.rb` and add these two lines:
 
 ```ruby
 Formtastic::FormBuilder.action_class_finder = Formtastic::ActionClassFinder
