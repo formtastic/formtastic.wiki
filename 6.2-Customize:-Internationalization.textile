@@ -40,7 +40,7 @@ Formtastic supports localized *labels*, *hints*, *legends*, *actions* using the 
 *1. Enable I18n lookups by default (config/initializers/"formtastic.rb":http://github.com/justinfrench/formtastic/blob/master/generators/formtastic/templates/formtastic.rb):*
 
 <pre>
-  Formtastic::SemanticFormBuilder.i18n_lookups_by_default = true
+  Formtastic::FormBuilder.i18n_lookups_by_default = true
 </pre>
 
 *2. Add some cool label-translations/variants (@config/locale/en.yml@):*
@@ -114,7 +114,7 @@ _Note: Slightly different because Formtastic can't guess how you group fields in
 If I18n-lookups is disabled, i.e.:
 
 <pre>
-  Formtastic::SemanticFormBuilder.i18n_lookups_by_default = false
+  Formtastic::FormBuilder.i18n_lookups_by_default = false
 </pre>
 
 ...then you can enable I18n within the forms instead:
