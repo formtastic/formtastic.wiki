@@ -7,7 +7,7 @@ Experienced Rails developers can skip this topic with the possible exception of 
 The example files combined with this short Formtastic code block
 
 <pre>
-<% semantic_form_for @book do |form| %>
+<%= semantic_form_for @book do |form| %>
     <%= form.inputs %>
     <%= form.buttons %>
 <% end %>
