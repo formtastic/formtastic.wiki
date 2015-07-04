@@ -5,8 +5,12 @@
 
 NOTES RE  IEFIXES.CSS FILE: 
 
-This I.E. css adaption file makes accommodation for IE 6's inability to respond to child selectors and instead uses descendant selectors
- - it also includes a second change to override the Formtastic default css file (formtastic.css) and by doing so renders radio button blocks horizontally as compared to the default css file's vertical rendering. In this case, the code (the radio overrides section) accommodates both IE6's and IE7's inability to correctly render the css declaration @display: inline-block;@
+This I.E. css adaption file makes accommodation for IE 6's inability to respond to child selectors and
+instead uses descendant selectors
+ - it also includes a second change to override the Formtastic default css file (formtastic.css) and
+by doing so renders radio button blocks horizontally as compared to the default css file's vertical
+rendering. In this case, the code (the radio overrides section) accommodates both IE6's and IE7's
+inability to correctly render the css declaration @display: inline-block;@
 
 ======================================================
 
