@@ -48,6 +48,7 @@ Formtastic supports localized *labels*, *hints*, *legends*, *actions* using the 
 <pre>
   en:
     formtastic:
+      required: required field
       titles:
         post_details: "Post details"
       labels:
