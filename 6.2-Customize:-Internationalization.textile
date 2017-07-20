@@ -166,3 +166,12 @@ For more flexible forms; Formtastic can find translations using a bottom-up appr
 </pre>
 
 Values for @labels@/@hints@/@actions@ are can take values: @String@ (explicit value), @Symbol@ (i18n-lookup-key relative to the current "type", e.g. actions:), @true@ (force I18n lookup), @false@ (force no I18n lookup). Titles (legends) can only take: @String@ and @Symbol@ - true/false have no meaning.
+
+*7. PORO I18n lookup:*
+To add translations for pure Ruby objects, e.g. Form Objects, Formtastic uses the following method chain to identify the model name of the object being used to build the form:
+
+```
+[YourClass].model_name.to_s.underscore
+```
+
+So if you have a class FormObjects::UserSignup, it will become "form_objects/user_signup"
