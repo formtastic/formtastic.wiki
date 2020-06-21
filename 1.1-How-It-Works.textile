@@ -13,7 +13,7 @@ The example files combined with this short Formtastic code block
 <% end %>
 </pre>
 
-generates "this HTML form:":http://wiki.github.com/justinfrench/formtastic/71-example-rendered-html
+generates "this HTML form:":https://github.com/formtastic/formtastic/wiki/7.1-Example-Rendered-HTML
 
 A lot of form for a little Formtastic. Let's look at how it's done.
 
