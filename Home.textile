@@ -5,7 +5,7 @@ Formtastic is a Ruby on Rails form builder plugin with a sweet DSL to pump out s
 h2. Getting started
 
 * Start with the "README":http://github.com/justinfrench/formtastic
-* Check out the RubyDoc documentation on "rubydoc.info":https://rubydoc.info/github/justinfrench/formtastic
+* Check out the RubyDoc documentation on "rubydoc.info":https://rubydoc.info/github/formtastic/formtastic
 * Follow "@formtastic":http://twitter.com/formtastic and "@justinfrench":http://twitter.com/justinfrench
 
 h2. Getting Help
